@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-05",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -51,17 +51,17 @@
         },
         {
           "slug": "jaclynn-seah",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Singapore itinerary ideas for trip planning",
+          "gift_url": "https://theoccasionaltraveller.com/singapore-itinerary-ideas/",
           "website": "https://theoccasionaltraveller.com/",
-          "social": ""
+          "social": "https://instagram.com/theoccasionaltraveller"
         },
         {
           "slug": "paula-morgan",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Thailand 4 Day Taster - One Day Itineraries for 4 Popular Destinations",
+          "gift_url": "https://thailandawaits.com/itinerary_download/",
           "website": "https://thailandawaits.com",
-          "social": ""
+          "social": "https://www.facebook.com/groups/thailandawaits"
         },
         {
           "slug": "harry-vu",
@@ -72,15 +72,15 @@
         },
         {
           "slug": "vicki",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.youtube.com/@Vickipedia_China",
-          "social": ""
+          "gift_title": "China Travel Confidence Kit",
+          "gift_url": "https://sunny-artisan-7736.kit.com/vickipedia",
+          "website": "https://payhip.com/VickipediaChina",
+          "social": "https://www.youtube.com/@Vickipedia_China"
         },
         {
           "slug": "aran",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "The Ultimate Korea Survival Checklist: 50 Essential Insider Tips",
+          "gift_url": "https://k-guardian-angel.kit.com/f536af8b16",
           "website": "https://www.youtube.com/@Korea_expert",
           "social": ""
         },
@@ -89,7 +89,7 @@
           "gift_title": "",
           "gift_url": "",
           "website": "https://baliuntold.com/",
-          "social": ""
+          "social": "https://www.facebook.com/baliuntold/"
         },
         {
           "slug": "deborah",
@@ -107,27 +107,40 @@
         },
         {
           "slug": "tanya-korteling",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Button text: Get Your Free Cambodia Itinerary & Checklist  Virtual Gift Bag title: 10-Day Cambodia Itinerary, with Optional 4-Day Island Extension & Interactive Planning Checklist",
+          "gift_url": "https://mailchi.mp/abaaa452566b/tm8jyngwct",
           "website": "https://www.cantravelwilltravel.com",
-          "social": ""
+          "social": "https://instagram.com/cantravelwilltravel"
         },
         {
           "slug": "linawati-ismail",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.malaysia.travel/explore/choose-your-malaysia-mix",
-          "social": ""
+          "gift_title": "Your Free Guide to Malaysia",
+          "gift_url": "https://canva.link/lfmkderhfu12bwf",
+          "website": "https://malaysia.travel",
+          "social": "https://@malaysianorthamerica"
         },
         {
           "slug": "dave-and-abby",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.youtube.com/DaveOnArrival",
-          "social": ""
+          "gift_title": "Manila Cheat Sheet",
+          "gift_url": "https://dave-on-arrival.kit.com/manilasurvivalguide",
+          "website": "https://www.youtube.com/daveonarrival",
+          "social": "https://www.facebook.com/daveonarrival"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
+          "image": "theoccasionaltraveller-discountedhourlyrateSG.jpg",
+          "brand": "The Occasional Traveller",
+          "description_html": "<p>Discounted hourly rate when booking private small group tours in Singapore with The Occasional Traveller. S$50/hour instead of S$60/hour - save S$40 or more off the usual price on a half-day exploration of Singapore beyond the tourist trail.</p>"
+        },
+        {
+          "title": "Japan Planner Bundle",
+          "image": "Japan Planning Bundle (1).jpg",
+          "brand": "Japlanease",
+          "description_html": "<p>This printable or digital planner helps you organise your trip to Japan, step by step.</p><ul><li>Planning sheets</li><li>Where to Stay</li><li>Sightseeing tips for Tokyo, Kyoto and Osaka</li><li>Itinerary Suggestions</li><li>Train Tips</li><li>And more</li><li>Plus two bonus planners - Packing List and Japanese Food Guide.</li><li>Google Docs format allows you to print your guide or fill it out online.</li></ul>"
+        }
+      ]
     },
     {
       "id": "recCmY5n4LgqWYozL",
@@ -142,17 +155,24 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Fitting several countries into one Asia trip can feel overwhelming, but it doesn't have to be. Tracy shares the five things she and Doug consider every time they plan a multi-country route, with examples from their own trips, including their upcoming vacation in Malaysia, Borneo, Brunei and Thailand.</p><p>You'll learn how to:</p><ul><li>Plan a route that flows well and decide which order to visit each place</li><li>Know what to book ahead and what to keep flexible</li><li>Avoid common mistakes that catch travelers visiting multiple countries in one trip</li></ul>",
       "presenters": [
         {
           "slug": "tracy-and-doug-collins",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://globaltravelplanning.com/about-tracy/",
-          "social": ""
+          "gift_title": "Button: Free Asia Route Planner Gift bag: The Asia Route Planner: a 7-page printable to sketch your multi-country Asia route",
+          "gift_url": "https://uktravelplanning.kit.com/asia-route-planner",
+          "website": "https://globaltravelplanning.com",
+          "social": "https://instagram.com/globaltravelplanning"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Asia Trip Planning Pack (2027 edition)",
+          "image": "Global-Travel-Planning-Asia-Trip-Planning-Pack.jpg",
+          "brand": "Global Travel Planning",
+          "description_html": "<p>Our guide to planning an independent trip through Asia, built on our own travels.</p><ul><li>A multi-country planner: routes that flow, when to go, getting between countries, entry rules and what to book ahead</li><li>Nine pages on each of 12 destinations, Japan to the Philippines, with our route, where we stayed and a shorter version</li><li>A nine-page guide to what Asia costs</li></ul>"
+        }
+      ]
     },
     {
       "id": "rec21vvtSc3vhQMZq",
@@ -165,9 +185,9 @@
       "speakers": [
         "angela-jane"
       ],
-      "video_id": "cTloVlnYuvV",
+      "video_id": "",
       "video_ratio": null,
-      "description_html": "<p>Dreaming of travelling solo in Asia after 50, but unsure where to begin?</p><p>Join Angela Jane, founder of Travels of the World, for a five-step confidence plan drawn from her own experiences in Japan, Nepal, India and Bali.</p><p>Discover how to choose a trip with purpose, find your balance of independence and support, travel at your own pace and feel more prepared for arrival. You’ll leave with five questions to shape your first trip and one manageable action to take this week.</p>",
+      "description_html": "<p>Dreaming of travelling solo in Asia but unsure where to begin?</p><p>Join Angela Jane, founder of Travels of the World, for a five-step confidence plan drawn from her own experiences in Japan, Nepal, India and Bali.</p><p>Discover how to choose a trip with purpose, find your balance of independence and support, travel at your own pace and feel more prepared for arrival. You’ll leave with five questions to shape your first trip and one manageable action to take this week.</p>",
       "presenters": [
         {
           "slug": "angela-jane",
@@ -177,7 +197,14 @@
           "social": "https://instagram.com/angela50pluslife"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Your First Solo Trip After 50 — The Complete Plan",
+          "image": "Summit-Product-Image-2000x2000.png",
+          "brand": "Travels Of The World",
+          "description_html": "<p>Plan your first solo trip after 50 with more confidence and less overwhelm. This 29-page PDF guide includes 10 destination ideas, an example budget, a printable budget planner, packing suggestions, safety guidance and planning checklists. You’ll also find personal advice on eating alone and handling lonely moments, plus worksheets to work through worries, prepare your arrival and record essential contacts.</p><p>Created by Angela Jane, founder of Travels of the World, drawing on her own solo travel experiences. Download, print and work through it at your own pace.</p>"
+        }
+      ]
     },
     {
       "id": "recE398g5FWMPNQi2",
@@ -192,17 +219,49 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>&quot;Slow travel in Asia&quot; gives participants a chance to dream about a trip that's different to everyone else's, and will be one they absolutely love!</p><p>After watching, participants will:</p><ul><li>know more about what slow travel can mean</li><li>think more about what activities and sights they want to experience on their trips</li><li>learn that the trade-off for skipping some of the &quot;must sees&quot; is creating a unique travel experience with much deeper and fonder memories</li><li>have a structure to dream and plan their future Asian trips that is both fun and flexible</li></ul>",
       "presenters": [
         {
           "slug": "amanda-kendle",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.notaballerina.com/podcast",
-          "social": ""
+          "gift_title": "Travel Resources from Amanda",
+          "gift_url": "https://www.notaballerina.com/welcome-diy-trip-summit-viewers",
+          "website": "https://www.notaballerina.com/",
+          "social": "https://instagram.com/amandakendle"
         }
       ],
       "bonuses": []
+    },
+    {
+      "id": "rec5OINTtDaA7cUlM",
+      "title": "House-sitting in Asia (and Beyond)",
+      "day": 1,
+      "kind": "single",
+      "sort_rank": 2,
+      "display_order": 50,
+      "page_url": "https://diytripsummit.com/jen-day-1",
+      "speakers": [
+        "jen-and-stevo"
+      ],
+      "video_id": "",
+      "video_ratio": null,
+      "description_html": "<p>Imagine living in a traditional home in a Japanese village or a high-rise in Singapore, with a pet for company, and paying nothing for accommodation. That's house sitting: you care for a homeowner's pets and home while they're away and stay in their home for free.</p><p>Jen and Stevo have spent 1,000+ nights house sitting worldwide, over 400 nights in Asia.</p><p>You'll learn:</p><ul><li>How house sitting works</li><li>What it costs</li><li>How visas work</li><li>The 8 steps to land your first house sit</li><li>Questions to ask homeowners</li><li>How to spot red flags</li><li>And more</li></ul><p>Then grab their free house sitting guide.</p>",
+      "presenters": [
+        {
+          "slug": "jen-and-stevo",
+          "gift_title": "Your First House Sit: The 8-Step Roadmap",
+          "gift_url": "https://twocantravel.myflodesk.com/diytripsummithousesittingfreeguide",
+          "website": "https://www.youtube.com/@Twocantravel",
+          "social": "https://instagram.com/two_can_travel"
+        }
+      ],
+      "bonuses": [
+        {
+          "title": "Landing Your First House Sit: The Complete Starter Kit",
+          "image": "Landing Your First House Sit The Complete Starter Kit Cover Page.png",
+          "brand": "Two Can Travel",
+          "description_html": "<p><strong>Landing Your First House Sit: The Complete Starter Kit</strong> is a step-by-step guide by Jen and Stevo from Two Can Travel. They've done 35+ sits, 1,000+ nights of free accommodation in 13 countries.</p><p>Learn how to land your first house sit, even with no experience.</p><ul><li>Build a profile homeowners trust</li><li>Get references as a new sitter (video training)</li><li>Use our proven application templates</li><li>Ask the right questions on your first call, and spot red flags</li><li>Prepare for arrival, stay, and departure</li><li>Earn 5-star reviews</li><li>Plan for international sits</li></ul><p>Instant PDF download, yours to keep, plus all future updates.</p>"
+        }
+      ]
     },
     {
       "id": "recGrCFTTfSXWWKe3",
@@ -210,7 +269,7 @@
       "day": 1,
       "kind": "single",
       "sort_rank": 2,
-      "display_order": 50,
+      "display_order": 60,
       "page_url": "https://diytripsummit.com/preethi-day-1",
       "speakers": [
         "preethi-chandrasekhar"
@@ -235,46 +294,21 @@
       "day": 1,
       "kind": "single",
       "sort_rank": 2,
-      "display_order": 60,
+      "display_order": 70,
       "page_url": "https://diytripsummit.com/erin-day-1",
       "speakers": [
         "erin-holmes"
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Ready to eat your way around Southeast Asia? Forget boring tourist traps and discover where the really good stuff is hiding!</p><p>In this presentation, you'll learn how to:</p><ul><li>Find the local food gems that don't always make it into guidebooks.</li><li>Decode those mysterious menus without accidentally ordering something completely unexpected!</li><li>Discover the must-try dishes across Bali, Thailand, Vietnam, Malaysia and Singapore.</li><li>Be adventurous with your taste buds without spending your holiday hugging the bathroom!</li></ul><p>Expect plenty of foodie inspiration, practical tips and a few delicious reasons to book your next trip. Come hungry. Your taste buds are going travelling!</p>",
       "presenters": [
         {
           "slug": "erin-holmes",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://explorewitherin.com/",
-          "social": ""
-        }
-      ],
-      "bonuses": []
-    },
-    {
-      "id": "rec5OINTtDaA7cUlM",
-      "title": "House-sitting in Asia (and Beyond)",
-      "day": 1,
-      "kind": "single",
-      "sort_rank": 2,
-      "display_order": 70,
-      "page_url": "https://diytripsummit.com/jen-day-1",
-      "speakers": [
-        "jen-and-stevo"
-      ],
-      "video_id": "",
-      "video_ratio": null,
-      "description_html": "",
-      "presenters": [
-        {
-          "slug": "jen-and-stevo",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://youtube.com/twocantravel",
-          "social": ""
+          "gift_title": "Yes SEND ME THE FOOD",
+          "gift_url": "https://explorewitherin.com/southeast-asia-foodie-cheat-sheet/",
+          "website": "https://explorewitherin.com",
+          "social": "https://instagram.com/explorewitherin"
         }
       ],
       "bonuses": []
@@ -317,14 +351,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Some of Asia's most remarkable places hide in plain sight. History-first travel advisor, Audra of The Nerd Traveler, shows you how to go beyond the checklist.</p><p>You'll learn what World Heritage status means, discover your heritage travel type, and learn how to navigate UNESCO's website.</p><p>Then you'll learn 4 ways to find the sites most travelers miss, from newly inscribed gems to quiet neighbors of famous landmarks. You'll leave with a challenge and a free UNESCO World Heritage Passport to start your dream list.</p>",
       "presenters": [
         {
           "slug": "audra-morris",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.thenerdtraveler.com/about/",
-          "social": ""
+          "gift_title": "UNESCO World Heritage Passport",
+          "gift_url": "https://the-nerd-traveler.kit.com/58244cc75e",
+          "website": "https://www.thenerdtraveler.com/",
+          "social": "https://instagram.com/the_nerd_traveler"
         }
       ],
       "bonuses": []
@@ -355,64 +389,71 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>You may have heard of Google Flights and Google Maps, but most travelers miss the lesser-known features that save the most time and money.</p><p>Jedd Chang of Intentional Travelers shares the free tools and tricks he and Michelle have relied on since 2014 to plan affordable trips without the overwhelm.</p><p>Learn where to find the cheapest destinations and dates, track prices, map out transit, and uncover local gems, plus simple research habits that keep your options open so you can potentially save even more.</p><p>You'll leave ready to plan your Asia trip smarter, faster, and with more confidence.</p>",
       "presenters": [
         {
           "slug": "jedd-chang",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Pre-Trip Phone Checklist",
+          "gift_url": "https://intentionaltravelers.com/phone",
           "website": "https://intentionaltravelers.com",
-          "social": ""
-        }
-      ],
-      "bonuses": []
-    },
-    {
-      "id": "recYL87ldqwH87nEW",
-      "title": "5 Sweet Spots to Fly to Asia With Points",
-      "day": 2,
-      "kind": "single",
-      "sort_rank": 1,
-      "display_order": 20,
-      "page_url": "https://diytripsummit.com/daniel-day-2",
-      "speakers": [
-        "daniel-burnham"
-      ],
-      "video_id": "",
-      "video_ratio": null,
-      "description_html": "",
-      "presenters": [
-        {
-          "slug": "daniel-burnham",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.dailydrop.com/pro?via=intentionaltravel",
-          "social": ""
+          "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
       "bonuses": []
     },
     {
       "id": "recdULRxI81ZLPqhi",
-      "title": "How to Use Award Point Hotel Stays in Asia",
+      "title": "How to Use Award Points for Hotel Stays in Asia",
       "day": 2,
       "kind": "single",
       "sort_rank": 1,
-      "display_order": 30,
+      "display_order": 20,
       "page_url": "https://diytripsummit.com/megan-day-2",
       "speakers": [
         "megan-johnston"
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "<p>Ready to turn your hotel points into unforgettable stays in Asia? In this presentation, Megan from Daily Drop breaks down how to earn hotel points, where to redeem them, and how to find incredible value across Asia. Whether you're dreaming of a luxury resort, exploring vibrant cities, or stretching your points for multiple nights, you'll learn the ins and outs of hotel rewards programs, which brands offer the best opportunities, and common rookie mistakes to avoid. Walk away with practical tips, tools, and a simple game plan to turn your points into your next Asian adventure!</p>",
+      "description_html": "<p>Ready to turn your hotel points into unforgettable stays in Asia?</p><p>In this presentation, Megan from Daily Drop breaks down how to earn hotel points, where to redeem them, and how to find incredible value across Asia.</p><p>Whether you're dreaming of a luxury resort, exploring vibrant cities, or stretching your points for multiple nights, you'll learn the ins and outs of hotel rewards programs, which brands offer the best opportunities, and common rookie mistakes to avoid.</p><p>Walk away with practical tips, tools, and a simple game plan to turn your points into your next Asian adventure!</p>",
       "presenters": [
         {
           "slug": "megan-johnston",
           "gift_title": "Daily Drop Newsletter",
-          "gift_url": "https://www.dailydrop.com/sign-up?via=intentionaltravel",
+          "gift_url": "https://dailydrop.com/sign-up?utm_source=diy-trip-summit&utm_medium=megan-presentation",
           "website": "https://www.dailydrop.com/sign-up?via=intentionaltravel",
           "social": "https://instagram.com/dailydrop"
+        }
+      ],
+      "bonuses": [
+        {
+          "title": "Daily Drop Pro",
+          "image": "DIYTrip.png",
+          "brand": "Daily Drop",
+          "description_html": "<p><em>Never overpay for travel again!</em> Daily Drop Pro finds the best cash and points deals for your exact travel goals...</p><p>With Daily Drop Pro, you get:</p><ul><li>Custom flight &amp; hotel deal alerts (cash and points)</li><li>Unlimited award searches across over 140+ airline and hotel programs</li><li>Community support so you are never stuck on planning your next trip!</li></ul><p>No more guessing. No more missed deals.</p><p>Take $50 off your first year.</p><p>Offer ends February 1, 2027.</p><p>Start saving on your next trip today!</p>"
+        }
+      ]
+    },
+    {
+      "id": "recYL87ldqwH87nEW",
+      "title": "How To Use Points And Miles For Flights To Asia",
+      "day": 2,
+      "kind": "single",
+      "sort_rank": 1,
+      "display_order": 30,
+      "page_url": "https://diytripsummit.com/daniel-day-2",
+      "speakers": [
+        "daniel-burnham"
+      ],
+      "video_id": "",
+      "video_ratio": null,
+      "description_html": "<p>Asia is far, and lie-flat seats across the Pacific can cost around $4,000 one-way. This beginner-friendly session shows how to get there on points instead.</p><p>Daniel Burnham, who sources the flight deals for Daily Drop, explains the four ways to earn airline miles, why the airline you fly often isn't the program you book with, and three programs that unlock outsized value to Asia.</p><p>You'll learn how to search for award seats, judge whether a redemption is a good deal, and avoid rookie mistakes.</p>",
+      "presenters": [
+        {
+          "slug": "daniel-burnham",
+          "gift_title": "Daily Drop Newsletter",
+          "gift_url": "https://dailydrop.com/sign-up?utm_source=diy-trip-summit&utm_medium=daniel-presentation",
+          "website": "https://dailydrop.com/sign-up?utm_source=diy-trip-summit&utm_medium=daniel-presentation",
+          "social": ""
         }
       ],
       "bonuses": []
@@ -430,14 +471,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Answering the most common questions for first time DIY travelers to SE Asia, Kris from Travel Past 50 covers how long a trip to plan, when to go, and how long to stay in each place. Learn the three factors that will help set your travel dates, and key guidelines for pacing trips of 3 weeks up to 2 months. Find out how to access trusted tips and resources to make your well-planned trip most rewarding and enjoyable.</p>",
       "presenters": [
         {
           "slug": "kristin-henning",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://travelpast50.com/about-us/",
-          "social": ""
+          "gift_title": "DIY Asia Cheat Sheet: Trip Timing and Pacing (with bonus tips on home securing and safe travels)",
+          "gift_url": "https://travelpast50.com/DIYAsia",
+          "website": "https://travelpast50.com/",
+          "social": "https://www.facebook.com/travelpast50"
         }
       ],
       "bonuses": []
@@ -455,7 +496,7 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "<p>Planning a trip to Asia with limited mobility doesn't have to be overwhelming!</p><p>In this presentation, I'll share five practical travel-planning tips, using real-life examples from my trip to Japan, to help you create a trip that works with your body and your pace.</p><p>You'll learn how to:</p><ul><li>Choose transportation that suits your needs</li><li>Recognize and respect your limits</li><li>Allow extra time to explore big cities</li><li>Use Google Maps to organize daily itineraries</li><li>Prioritize the sights that matter most</li></ul><p>Perfect for travelers with disabilities, chronic illness, or anyone who prefers a slower pace!</p>",
+      "description_html": "<p>Planning a trip to Asia with limited mobility doesn't have to be overwhelming!</p><p>In this presentation, Robyn shares five practical travel-planning tips, using real-life examples from her trip to Japan, to help you create a trip that works with your body and your pace.</p><p>You'll learn how to:</p><ul><li>Choose transportation that suits your needs</li><li>Plan great trips around your limits</li><li>Use free tools to help organize daily itineraries</li></ul><p>Perfect for travelers with disabilities, chronic illness, or anyone who prefers a slower pace.</p>",
       "presenters": [
         {
           "slug": "robyn-dirk",
@@ -530,14 +571,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Travel planning can get overwhelming fast, especially when AI gives you answers that sound more certain than they are. In this session, you'll learn when you can use an AI answer to move forward, and when do you need to verify it before you act?</p><p>This session teaches a simple Green, Yellow, and Red framework for using AI with more confidence when you travel.</p><p>You’ll leave with a verification checklist and access to a tracking log to record what you’ve confirmed, where you checked, and what’s still open.</p>",
       "presenters": [
         {
           "slug": "jo-anne-dragoun",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "AI Travel Research Playbook",
+          "gift_url": "https://member.retirementbestie.com/courses/checkout/29f1f622-493a-4f57-acb3-c357ad14ac9d",
           "website": "https://retirementbestie.com",
-          "social": ""
+          "social": "https://www.youtube.com/@retirementbestie"
         }
       ],
       "bonuses": []
@@ -555,17 +596,24 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Rachel explains how to pack for a trip of any length with only a carry-on bag and an under-seat bag. The presentation includes a packing demonstration and tips for:</p><ul><li>how to manage when your trip is longer than a week</li><li>what to pack (+ a free checklist to use)</li><li>what not to pack</li><li>tips for souvenirs and shopping</li><li>when to check a bag</li></ul>",
       "presenters": [
         {
           "slug": "rachel-heller",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Minimalist Packing List - Rachel's Ruminations",
+          "gift_url": "https://rachelsruminations.com/subscribe-to-get-your-free-packing-list/",
           "website": "https://rachelsruminations.com",
-          "social": ""
+          "social": "https://instagram.com/rachels_ruminations"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "A Beginner's Guide to Independent Travel",
+          "image": "Rachels-Ruminations-A-Beginners-Guide-to-Independent-Travel.jpg",
+          "brand": "Rachel's Ruminations",
+          "description_html": "<p>In her 100+-page e-book, <em>A Beginner's Guide to Independent Travel,</em> Rachel Heller's practical advice takes the newbie independent traveler through all the steps: choosing a destination, booking flights, planning the trip, getting all the required documentation in order, packing, getting around, and much more. She finishes with a few more specialized chapters addressing solo travel and sustainability.</p>"
+        }
+      ]
     },
     {
       "id": "recGHvMMXzJ34NLYV",
@@ -618,14 +666,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>That smartphone in your pocket is the secret to visiting unfamiliar places with more confidence, safety, and less stress. In this session, your host of the summit reveals:</p><ul><li>Myths about tech that may be holding you back from smarter travel</li><li>The top essential apps for travel in Asia</li><li>Tips to avoid roaming costs and stay connected across borders</li><li>Easy steps to prepare your phone before leaving home</li></ul>",
       "presenters": [
         {
           "slug": "michelle-chang",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Pre-Trip Phone Checklist",
+          "gift_url": "https://intentionaltravelers.com/phone",
           "website": "https://intentionaltravelers.com",
-          "social": ""
+          "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
       "bonuses": []
@@ -643,14 +691,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>The first 12 hours of a trip set the tone, and arriving somewhere new in Asia on your own can feel intimidating, especially when nothing is in English.</p><p>Jedd Chang of Intentional Travelers walks you through what to sort out at your kitchen table before you fly, with practical tips and a real-world demo.</p><p>You'll also learn about transit cards, backup plans, finding your first meal, and when it's smart to get help.</p><p>Land feeling calm, capable, and ready to explore.</p>",
       "presenters": [
         {
           "slug": "jedd-chang",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Pre-Trip Phone Checklist",
+          "gift_url": "https://intentionaltravelers.com/phone",
           "website": "https://intentionaltravelers.com",
-          "social": ""
+          "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
       "bonuses": []
@@ -700,21 +748,28 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Let’s be honest for a second - dreaming about Asia is the fun part, until you stare at a 16-hour flight and a massive foreign airport where you don’t speak the language.</p><p>Paul and Heather from _The Freedom Strategy _have been traveling full time for 3+ years and have learned that flying to Asia takes a plan!</p><p>They share their exact game plan so you step off that plane feeling like a confident global navigator, ready to explore Asia on your own terms!</p>",
       "presenters": [
         {
           "slug": "paul-and-heather",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://www.youtube.com/@TheFreedomStrategy",
-          "social": ""
+          "gift_title": "Retirement Travel Roadmap",
+          "gift_url": "https://heather-thefreedomstrategy-com.kit.com/20465aacfd",
+          "website": "https://www.thefreedomstrategy.com",
+          "social": "https://www.youtube.com/c/@thefreedomstrategy"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Passport to Freedom eBook",
+          "image": "Passport to Freedom.png",
+          "brand": "The Freedom Strategy",
+          "description_html": "<p>Stop waiting for &quot;someday&quot; and start living the retirement adventure you actually earned! <strong>Passport to Freedom</strong> is our no-fluff operating system for extended world travel we've used in our 3+ years of full time travel, without draining your nest egg.</p><p>We cover everything from cutting the anchor on your house to navigating health insurance and packing in a single carry-on. Plus, you get exclusive access to <strong>The Couples Travel Compass</strong>, our proprietary AI tool that delivers your top five compromise-free destinations straight to your inbox!</p>"
+        }
+      ]
     },
     {
       "id": "reccDMJYggwV0WnMi",
-      "title": "How to Handle Money Abroad",
+      "title": "Cash, Cards & Costly Mistakes: Navigating Money in Asia",
       "day": 3,
       "kind": "single",
       "sort_rank": 2,
@@ -725,14 +780,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Feel more confident handling money in Asia. Drawing on four years of full-time travel, Judy and Kevin (Finding Gina Marie on YouTube) share firsthand experiences and practical strategies to help you:</p><ul><li>Choose the right cards, ATMs, and currency exchange options</li><li>Avoid hidden fees and unfavorable currency conversions</li><li>Navigate surprising country-specific payment quirks</li><li>Understand tipping customs and avoid currency mistakes</li><li>Recognize tourist scams and common payment mistakes</li></ul><p>Spend less time worrying about money and more time enjoying Asia.</p><p>Download our FREE Asia Money Guide and get 10% off Voyage Vault.</p>",
       "presenters": [
         {
           "slug": "judy-and-kevin",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Asia Money Guide—What to Know BEFORE You Go",
+          "gift_url": "https://findingginamarie.com/free-asia-money-guide",
           "website": "https://findingginamarie.com",
-          "social": ""
+          "social": "https://www.youtube.com/@FindingGinaMarie"
         }
       ],
       "bonuses": []
@@ -750,7 +805,7 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "<p>Here’s the new description, about 90 words:</p><p>Travel Southeast Asia with confidence! Tina, a nurse who slow travels through the region, shares what really goes wrong for travelers and how to keep it from happening to you.</p><p>You’ll learn how to:</p><ul><li>Pack medications legally</li><li>Enjoy street food without getting sick</li><li>Handle the heat and spot heat stroke</li><li>Prevent dengue, rabies and scooter injuries</li><li>Find good care and make sure your insurance covers you</li></ul><p>Plus, download our free “Stay Healthy in SE Asia” toolkit. It lists the apps we use for air quality, doctor visits, rides, phone data and money, and it includes money-saving discount codes.</p>",
+      "description_html": "<p>Travel Southeast Asia with confidence! Tina, a nurse who slow travels through the region, shares what really goes wrong for travelers and how to keep it from happening to you.</p><p>You’ll learn how to:</p><ul><li>Pack medications legally</li><li>Enjoy street food without getting sick</li><li>Handle the heat and spot heat stroke</li><li>Prevent dengue, rabies and scooter injuries</li><li>Find good care and make sure your insurance covers you</li></ul><p>Plus, download our free “Stay Healthy in SE Asia” toolkit. It lists the apps we use for air quality, doctor visits, rides, phone data and money, and it includes money-saving discount codes.</p>",
       "presenters": [
         {
           "slug": "tyke-tina",
@@ -775,7 +830,7 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "<p>You've spent months planning your trip only to arrive and not be able to get what you want because there's a language barrier. Let's fix that.</p><p>In this session, without long lists &amp; overwhelming grammar, you'll learn how to say a lot with just a little language.</p><p>I'll cover:</p><ul><li>Which language essentials to focus on wherever you're going to always make your first interactions super easy</li><li>How to handle different scripts and writing systems (without needing to spend hours learning them perfectly!)</li><li>Why you only need to worry about one app (both before your trip &amp; during it)</li></ul>",
+      "description_html": "<p>You've spent months planning your trip only to arrive and not be able to get what you want because there's a language barrier. Let's fix that.</p><p>In this session, without long lists or overwhelming grammar, you'll learn how to say a lot with just a little language.</p><p>Lindsay covers:</p><ul><li>Which language essentials to focus on wherever you're going to always make your first interactions super easy</li><li>How to handle different scripts and writing systems (without needing to spend hours learning them perfectly!)</li><li>Why you only need to worry about one app (both before your trip &amp; during it)</li></ul>",
       "presenters": [
         {
           "slug": "lindsay-dow",
@@ -785,7 +840,14 @@
           "social": "https://www.youtube.com/@LindsayDowLanguages"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Travel Fluent",
+          "image": "LindsayDoesLanguages-TravelFluent.png",
+          "brand": "Lindsay Does Languages",
+          "description_html": "<p>Travel Fluent will show you have to easily and quickly learn enough for your upcoming trip.</p><p>No need to follow textbooks and feel like it's not relevant for you. No need to rely on Google Translate a feel like a total outsider.</p><p>You'll learn...</p><ul><li>Exactly which words to bother learning for travel</li><li>The non-language advice that will make your trip so much more enjoyable</li><li>How to peacefully decide what to do when you get home - to keep learning or not to keep learning</li></ul>"
+        }
+      ]
     },
     {
       "id": "recVSNsCzkphswptH",
@@ -825,14 +887,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Turn &quot;meh&quot; travel shots into &quot;wow&quot; photos—without spending hours on a computer or learning technical settings like white balance or dynamic range.</p><p>In just 30 seconds per photo right on your phone or in Google Photos, you can make shots look the way the moment felt so friends say, <em>&quot;Wow, nice photo!&quot;</em></p><p>From simple crops_ _to _s_mart fixes like cleaning up a photo shot thru a dirty window, removing glasses glare, restoring old or underwater colors, and sharing to Gemini, Chris and Jim of Geeks On Tour show you how to get better results with your own smartphone photography.</p>",
       "presenters": [
         {
           "slug": "jim-and-chris",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://geeksontour.com/",
-          "social": ""
+          "gift_title": "Google Photos Learning Checklist and Quickstart Guide",
+          "gift_url": "https://geeks-on-tour.optin.com/forms/4b1c08f6-2a01-41af-9705-ea42428d4a84",
+          "website": "https://geeksontour.com",
+          "social": "https://facebook.com/geeksontour"
         }
       ],
       "bonuses": []

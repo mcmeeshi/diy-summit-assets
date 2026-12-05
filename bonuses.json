@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-05",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -17,9 +17,99 @@
       "brand": "Medjet",
       "category": "Discount",
       "sponsor": true,
-      "rank": null,
+      "rank": 10,
       "description_html": "<p>Save 10% on most annual MEDJET MEMBERSHIPS.</p><ul><li>Get to hospital AT HOME, not just the “nearest adequate” one most travel insurance and fancy credit card medevac benefits are limited to;</li><li>Add 24/7 security &amp; crisis response benefits, including security evacuation if necessary, by choosing MedjetHorizon.</li></ul><p>A single air medical transport from Asia can cost over $300,000. Security and natural disasters in the region are always a concern. Protect yourself! Enroll in Medjet before you go.</p><p>Offer ends 3/1/2027. Offer not available on Short Term, Diamond and some specialty memberships.</p>",
       "airtable_id": "recv9QlGSgNlU6eFF"
+    },
+    {
+      "title": "Asia Trip Planning Pack (2027 edition)",
+      "image": "Global-Travel-Planning-Asia-Trip-Planning-Pack.jpg",
+      "brand": "Global Travel Planning",
+      "category": "Destination",
+      "sponsor": false,
+      "rank": 10,
+      "description_html": "<p>Our guide to planning an independent trip through Asia, built on our own travels.</p><ul><li>A multi-country planner: routes that flow, when to go, getting between countries, entry rules and what to book ahead</li><li>Nine pages on each of 12 destinations, Japan to the Philippines, with our route, where we stayed and a shorter version</li><li>A nine-page guide to what Asia costs</li></ul>",
+      "airtable_id": "recbvEh37PpxGBZsm"
+    },
+    {
+      "title": "Travel Fluent",
+      "image": "LindsayDoesLanguages-TravelFluent.png",
+      "brand": "Lindsay Does Languages",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 10,
+      "description_html": "<p>Travel Fluent will show you have to easily and quickly learn enough for your upcoming trip.</p><p>No need to follow textbooks and feel like it's not relevant for you. No need to rely on Google Translate a feel like a total outsider.</p><p>You'll learn...</p><ul><li>Exactly which words to bother learning for travel</li><li>The non-language advice that will make your trip so much more enjoyable</li><li>How to peacefully decide what to do when you get home - to keep learning or not to keep learning</li></ul>",
+      "airtable_id": "recNiMvHAmvwJJwTL"
+    },
+    {
+      "title": "Daily Drop Pro",
+      "image": "DIYTrip.png",
+      "brand": "Daily Drop",
+      "category": "Discount",
+      "sponsor": true,
+      "rank": 20,
+      "description_html": "<p><em>Never overpay for travel again!</em> Daily Drop Pro finds the best cash and points deals for your exact travel goals...</p><p>With Daily Drop Pro, you get:</p><ul><li>Custom flight &amp; hotel deal alerts (cash and points)</li><li>Unlimited award searches across over 140+ airline and hotel programs</li><li>Community support so you are never stuck on planning your next trip!</li></ul><p>No more guessing. No more missed deals.</p><p>Take $50 off your first year.</p><p>Offer ends February 1, 2027.</p><p>Start saving on your next trip today!</p>",
+      "airtable_id": "rec4x8kUoVouOsXRr"
+    },
+    {
+      "title": "Landing Your First House Sit: The Complete Starter Kit",
+      "image": "Landing Your First House Sit The Complete Starter Kit Cover Page.png",
+      "brand": "Two Can Travel",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 20,
+      "description_html": "<p><strong>Landing Your First House Sit: The Complete Starter Kit</strong> is a step-by-step guide by Jen and Stevo from Two Can Travel. They've done 35+ sits, 1,000+ nights of free accommodation in 13 countries.</p><p>Learn how to land your first house sit, even with no experience.</p><ul><li>Build a profile homeowners trust</li><li>Get references as a new sitter (video training)</li><li>Use our proven application templates</li><li>Ask the right questions on your first call, and spot red flags</li><li>Prepare for arrival, stay, and departure</li><li>Earn 5-star reviews</li><li>Plan for international sits</li></ul><p>Instant PDF download, yours to keep, plus all future updates.</p>",
+      "airtable_id": "recZbQMejro562AAi"
+    },
+    {
+      "title": "Your First Solo Trip After 50 — The Complete Plan",
+      "image": "Summit-Product-Image-2000x2000.png",
+      "brand": "Travels Of The World",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 20,
+      "description_html": "<p>Plan your first solo trip after 50 with more confidence and less overwhelm. This 29-page PDF guide includes 10 destination ideas, an example budget, a printable budget planner, packing suggestions, safety guidance and planning checklists. You’ll also find personal advice on eating alone and handling lonely moments, plus worksheets to work through worries, prepare your arrival and record essential contacts.</p><p>Created by Angela Jane, founder of Travels of the World, drawing on her own solo travel experiences. Download, print and work through it at your own pace.</p>",
+      "airtable_id": "recMKEuEd7sZzgGb0"
+    },
+    {
+      "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
+      "image": "theoccasionaltraveller-discountedhourlyrateSG.jpg",
+      "brand": "The Occasional Traveller",
+      "category": "Discount",
+      "sponsor": false,
+      "rank": 30,
+      "description_html": "<p>Discounted hourly rate when booking private small group tours in Singapore with The Occasional Traveller. S$50/hour instead of S$60/hour - save S$40 or more off the usual price on a half-day exploration of Singapore beyond the tourist trail.</p>",
+      "airtable_id": "recHgJw0TRdfCNg1Z"
+    },
+    {
+      "title": "Japan Planner Bundle",
+      "image": "Japan Planning Bundle (1).jpg",
+      "brand": "Japlanease",
+      "category": "Destination",
+      "sponsor": false,
+      "rank": 30,
+      "description_html": "<p>This printable or digital planner helps you organise your trip to Japan, step by step.</p><ul><li>Planning sheets</li><li>Where to Stay</li><li>Sightseeing tips for Tokyo, Kyoto and Osaka</li><li>Itinerary Suggestions</li><li>Train Tips</li><li>And more</li><li>Plus two bonus planners - Packing List and Japanese Food Guide.</li><li>Google Docs format allows you to print your guide or fill it out online.</li></ul>",
+      "airtable_id": "recSCE30xDVVJSvgE"
+    },
+    {
+      "title": "Passport to Freedom eBook",
+      "image": "Passport to Freedom.png",
+      "brand": "The Freedom Strategy",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 40,
+      "description_html": "<p>Stop waiting for &quot;someday&quot; and start living the retirement adventure you actually earned! <strong>Passport to Freedom</strong> is our no-fluff operating system for extended world travel we've used in our 3+ years of full time travel, without draining your nest egg.</p><p>We cover everything from cutting the anchor on your house to navigating health insurance and packing in a single carry-on. Plus, you get exclusive access to <strong>The Couples Travel Compass</strong>, our proprietary AI tool that delivers your top five compromise-free destinations straight to your inbox!</p>",
+      "airtable_id": "rechB9tso7s9HsOE2"
+    },
+    {
+      "title": "A Beginner's Guide to Independent Travel",
+      "image": "Rachels-Ruminations-A-Beginners-Guide-to-Independent-Travel.jpg",
+      "brand": "Rachel's Ruminations",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 50,
+      "description_html": "<p>In her 100+-page e-book, <em>A Beginner's Guide to Independent Travel,</em> Rachel Heller's practical advice takes the newbie independent traveler through all the steps: choosing a destination, booking flights, planning the trip, getting all the required documentation in order, packing, getting around, and much more. She finishes with a few more specialized chapters addressing solo travel and sustainability.</p>",
+      "airtable_id": "rec8plOzW4JylQ8xM"
     }
   ]
 }

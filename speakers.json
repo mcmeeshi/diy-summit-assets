@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-05",
   "cycle": "2027",
   "region": "Asia",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
@@ -122,7 +122,7 @@
       "has_headshot": true,
       "airtable_id": "recOikcqPr1RBUH54",
       "talk_titles": [
-        "5 Sweet Spots to Fly to Asia With Points"
+        "How To Use Points And Miles For Flights To Asia"
       ]
     },
     {
@@ -305,10 +305,10 @@
     {
       "slug": "john-and-kate",
       "name": "John and Kate",
-      "brand": "none",
+      "brand": "*",
       "role": "speaker",
       "country": "",
-      "link": "https://none",
+      "link": "",
       "photo": "",
       "bio": "John and Kate are retired teachers from Oregon.  They left the US in 2009 as Peace Corps volunteers assigned first to China and then to Jamaica.  They sold their home in 2015 and been since been engaged in slow overseas travel spending significant time in Mexico and Asia.  Their experience highlights the challenges of maintaining a nomadic lifestyle outside the US in retirement.",
       "has_rsvp": true,
@@ -331,7 +331,7 @@
       "has_headshot": true,
       "airtable_id": "recUkkVqcNzgaQDrw",
       "talk_titles": [
-        "How to Handle Money Abroad"
+        "Cash, Cards & Costly Mistakes: Navigating Money in Asia"
       ]
     },
     {
@@ -459,7 +459,7 @@
       "has_headshot": true,
       "airtable_id": "reczVwR4Srcf4oRRm",
       "talk_titles": [
-        "How to Use Award Point Hotel Stays in Asia"
+        "How to Use Award Points for Hotel Stays in Asia"
       ]
     },
     {
