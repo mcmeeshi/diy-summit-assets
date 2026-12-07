@@ -157,7 +157,7 @@
   },
   "bonuses": {
     "_note": "First Class Pass bonus block on the ThriveCart sales pages. Category values must match the Category field in Contributor Submission exactly; this list sets the section order and headings. featured_count is how many top-ranked bonuses get full cards (a page can override it with data-featured).",
-    "featured_count": 4,
+    "featured_count": 0,
     "categories": [
       {
         "value": "Destination",
