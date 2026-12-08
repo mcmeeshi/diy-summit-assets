@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "cycle": "2027",
   "region": "Asia",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
@@ -123,22 +123,6 @@
       "airtable_id": "recOikcqPr1RBUH54",
       "talk_titles": [
         "How To Use Points And Miles For Flights To Asia"
-      ]
-    },
-    {
-      "slug": "dannelle-gay",
-      "name": "Dannelle Gay",
-      "brand": "The Traveling Cheesehead",
-      "role": "speaker",
-      "country": "",
-      "link": "https://travelingcheesehead.com",
-      "photo": "",
-      "bio": "Dannelle Fraser Gay, known as The Traveling Cheesehead, is an award-winning travel writer, television host, podcaster, author, and professional chef with a passion for uncovering unforgettable destinations, unique experiences, and incredible food. Her television series, The Traveling Cheesehead Visits, airs on 91 stations across five states, while her travel writing, podcast, and social media platforms inspire audiences to explore beyond the ordinary. She is also the founder and editor of The Adapted Adventurer, an accessibility-focused travel publication dedicated to making travel more inclusive for everyone.",
-      "has_rsvp": true,
-      "has_headshot": true,
-      "airtable_id": "recVFQN2eQ7Qt6K81",
-      "talk_titles": [
-        "Splurge or Save: Budgeting Tips For Your Asia Trip"
       ]
     },
     {
@@ -427,7 +411,7 @@
       "has_headshot": true,
       "airtable_id": "recm9t2SCKM80cLse",
       "talk_titles": [
-        "Travel That Gives Back: How to Be a Responsible Visitor"
+        "Responsible Travel, Extraordinary Adventures: How to Travel Like You Mean It"
       ]
     },
     {
@@ -475,6 +459,7 @@
       "has_headshot": true,
       "airtable_id": "recs6qFPPvjw2cINp",
       "talk_titles": [
+        "How much should you DIY in Asia?",
         "Gem Destinations in Asia for First Time Visitors",
         "Must Have Smartphone Apps & Best Practices In Asia"
       ]
@@ -525,22 +510,6 @@
       "airtable_id": "recfBH3hiRpBeNeXT",
       "talk_titles": [
         "Gem Destinations in Asia for First Time Visitors"
-      ]
-    },
-    {
-      "slug": "preethi-chandrasekhar",
-      "name": "Preethi Chandrasekhar",
-      "brand": "TheEagerTraveler",
-      "role": "speaker",
-      "country": "",
-      "link": "https://www.instagram.com/eagertravele/?hl=en",
-      "photo": "",
-      "bio": "Preethi Chandrasekhar is a travel writer, photographer, speaker, and founder of TheEagerTraveler, a brand that inspires people to explore the outdoors, embrace adventure, and travel beyond their comfort zones. Born in India and raised in San Francisco, she brings a unique perspective to storytelling, championing greater representation in travel and outdoor spaces. Through practical travel guides, immersive storytelling, and women’s group trips, she helps travelers build confidence and meaningful connections. Her work centers on the belief that travel can create space for joy, personal growth, and a deeper connection with the world.",
-      "has_rsvp": true,
-      "has_headshot": true,
-      "airtable_id": "recYNmfWzQGHi4iX6",
-      "talk_titles": [
-        "DIY Hybrid: Using Day Tours and Self-Guided Packages in Asia"
       ]
     },
     {
