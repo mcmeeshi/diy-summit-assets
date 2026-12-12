@@ -1,0 +1,463 @@
+<!-- ============================================================
+     JAPAN - Country Confidence Brief
+     DIY Trip Summit Asia 2027 / First Class Pass
+     Generated from briefs-data.js - do not hand-edit, edit the source
+     ============================================================ -->
+<style>
+/* ============================================================
+   COUNTRY CONFIDENCE BRIEF - Learn lesson block
+   DIY Trip Summit Asia 2027 / First Class Pass
+   All styles scoped under .ccb- to prevent CSS leakage
+   ============================================================ */
+
+.ccb-wrap {
+  --ink: #313D41;
+  --ink-soft: #5a676b;
+  --rule: #dfe3e4;
+  --gold: #F3C180;
+  --gold-deep: #c9964d;
+  --blue: #657A9D;        /* brand blue: section numbers, headings, all links */
+  --blue-wash: #eef1f6;
+  --paper: #ffffff;
+  --warm-wash: #fdf6ea;
+
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 4px 48px;
+  font-size: 17.5px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+.ccb-wrap *, .ccb-wrap *::before, .ccb-wrap *::after { box-sizing: border-box; }
+
+/* ---------- masthead ---------- */
+.ccb-mast {
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+.ccb-eyebrow {
+  font-size: 11.5px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.ccb-title {
+  font-family: 'Aleo', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: 2.3rem;
+  line-height: 1.12;
+  margin: 0;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  gap: .4em;
+  flex-wrap: wrap;
+}
+.ccb-flag { font-size: 1.5rem; line-height: 1; }
+.ccb-standfirst {
+  margin: 10px 0 0;
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 54ch;
+}
+
+/* ---------- reviewer card ---------- */
+.ccb-reviewer {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: var(--warm-wash);
+  border-left: 4px solid var(--gold);
+  padding: 14px 18px;
+  margin: 0 0 30px;
+}
+.ccb-face {
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--gold);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Aleo', Georgia, serif;
+  font-size: 22px;
+  letter-spacing: .02em;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(49,61,65,.18);
+}
+.ccb-rev-meta { min-width: 0; }
+.ccb-rev-label {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+.ccb-rev-name {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}
+.ccb-rev-name a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+.ccb-rev-name a:hover { border-bottom-width: 2px; }
+.ccb-rev-brand { font-size: 14.5px; color: var(--ink-soft); margin: 1px 0 0; }
+.ccb-rev-date { font-size: 13px; color: var(--ink-soft); margin: 3px 0 0; font-style: italic; }
+
+/* ---------- sections ---------- */
+.ccb-sec { margin: 0 0 38px; }
+.ccb-h2 {
+  font-family: 'Aleo', Georgia, serif;
+  font-weight: 500;
+  font-size: 1.44rem;
+  color: var(--ink);
+  margin: 0 0 4px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--rule);
+}
+.ccb-h2 .ccb-num {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--blue);
+  width: 22px; height: 22px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 9px;
+  vertical-align: 3px;
+}
+.ccb-sec-note {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  margin: 9px 0 18px;
+}
+
+/* ---------- checklist ---------- */
+.ccb-check { list-style: none; margin: 0; padding: 0; }
+.ccb-check li {
+  display: flex;
+  gap: 13px;
+  padding: 13px 0;
+  border-bottom: 1px dotted var(--rule);
+  align-items: flex-start;
+}
+.ccb-check li:last-child { border-bottom: none; }
+.ccb-check input[type="checkbox"] {
+  flex: 0 0 22px;
+  width: 22px; height: 22px;
+  margin: 2px 0 0;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+.ccb-check label { cursor: pointer; }
+.ccb-check .ccb-lead { font-weight: 600; }
+.ccb-check input:checked + label { color: var(--ink-soft); }
+.ccb-check input:checked + label .ccb-lead { text-decoration: line-through; }
+
+/* ---------- plain list ---------- */
+.ccb-facts { list-style: none; margin: 0; padding: 0; }
+.ccb-facts li {
+  padding: 12px 0 12px 17px;
+  border-bottom: 1px dotted var(--rule);
+  position: relative;
+}
+.ccb-facts li:last-child { border-bottom: none; }
+.ccb-facts li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 21px;
+  width: 7px; height: 7px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+.ccb-facts .ccb-lead { font-weight: 600; }
+
+/* ---------- more info ---------- */
+.ccb-more {
+  background: var(--blue-wash);
+  padding: 15px 18px;
+  margin: 20px 0 0;
+  border-radius: 3px;
+}
+.ccb-more-h {
+  font-size: 11.5px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--blue);
+  margin: 0 0 9px;
+}
+.ccb-more ul { margin: 0; padding: 0; list-style: none; }
+.ccb-more li { padding: 4px 0 4px 15px; position: relative; font-size: 16px; }
+.ccb-more li::before {
+  content: "\2192";
+  position: absolute; left: 0; top: 4px;
+  color: var(--blue);
+  font-weight: 700;
+}
+.ccb-more a { color: var(--blue); text-decoration: none; border-bottom: 1px solid var(--blue); }
+.ccb-more a:hover { border-bottom-width: 2px; }
+.ccb-caveat { font-size: 13px; color: var(--ink-soft); font-style: italic; }
+
+/* inline links inside body copy */
+.ccb-check a, .ccb-facts a, .ccb-revnote a, .ccb-asof a {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid var(--blue);
+}
+.ccb-check a:hover, .ccb-facts a:hover, .ccb-revnote a:hover, .ccb-asof a:hover { border-bottom-width: 2px; }
+
+/* ---------- verify ---------- */
+.ccb-asof {
+  background: var(--warm-wash);
+  border: 1px solid #f0e0c2;
+  padding: 12px 15px;
+  font-size: 15px;
+  margin: 9px 0 16px;
+}
+.ccb-asof strong { font-weight: 600; }
+.ccb-gov { list-style: none; margin: 0; padding: 0; }
+.ccb-gov li {
+  padding: 9px 0;
+  border-bottom: 1px dotted var(--rule);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.ccb-gov li:last-child { border-bottom: none; }
+.ccb-gov .ccb-ctry {
+  flex: 0 0 142px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.ccb-gov a { color: var(--blue); text-decoration: none; border-bottom: 1px solid var(--blue); word-break: break-word; }
+.ccb-gov a:hover { border-bottom-width: 2px; }
+.ccb-gov small { display: block; color: var(--ink-soft); font-size: 13px; width: 100%; }
+
+.ccb-revnote {
+  border-left: 3px solid var(--blue);
+  padding: 2px 0 2px 15px;
+  margin: 20px 0 0;
+  font-size: 16px;
+}
+.ccb-revnote .ccb-more-h { color: var(--blue); margin-bottom: 5px; }
+
+/* ---------- utility bar ---------- */
+.ccb-tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 26px;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.ccb-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  border-radius: 4.5px;
+  padding: 9px 17px;
+  cursor: pointer;
+}
+.ccb-btn:hover { background: #eab66a; }
+.ccb-btn-ghost {
+  background: transparent;
+  border: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.ccb-btn-ghost:hover { background: #f6f7f7; }
+.ccb-tip { font-size: 13px; color: var(--ink-soft); }
+
+.ccb-foot {
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.ccb-foot .ccb-checked {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 560px) {
+  .ccb-wrap { font-size: 17px; padding: 0 2px 40px; }
+  .ccb-title { font-size: 1.85rem; }
+  .ccb-h2 { font-size: 1.28rem; }
+  .ccb-gov .ccb-ctry { flex: 0 0 100%; }
+  .ccb-reviewer { gap: 13px; padding: 13px 14px; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  .ccb-wrap { max-width: 100%; font-size: 11pt; color: #000; padding: 0; }
+  .ccb-tools { display: none !important; }
+  .ccb-title { font-size: 22pt; }
+  .ccb-h2 { font-size: 14pt; page-break-after: avoid; }
+  .ccb-sec { page-break-inside: avoid; margin-bottom: 20pt; }
+  .ccb-reviewer, .ccb-more, .ccb-asof { background: none !important; border-color: #999 !important; }
+  .ccb-more { border-left: 3px solid #999; padding-left: 12px; }
+  .ccb-check input[type="checkbox"] { -webkit-appearance: none; appearance: none; border: 1.5pt solid #000; border-radius: 2pt; }
+  .ccb-check input:checked + label .ccb-lead { text-decoration: none; }
+  a { color: #000; border-bottom: none !important; }
+}
+</style>
+
+<div class="ccb-wrap">
+
+  <header class="ccb-mast">
+    <p class="ccb-eyebrow">Country Confidence Brief &nbsp;&middot;&nbsp; First Class Pass</p>
+    <h1 class="ccb-title"><span class="ccb-flag">🇯🇵</span> Japan</h1>
+    <p class="ccb-standfirst">What catches North American travelers off guard, and what to do about it before you go.</p>
+  </header>
+
+  <div class="ccb-reviewer">
+    <img class="ccb-face" src="https://raw.githubusercontent.com/mcmeeshi/diy-summit-assets/main/images/speakers/helen-foster.jpg" alt="Helen Foster">
+    <div class="ccb-rev-meta">
+      <p class="ccb-rev-label">Reviewed by a Japan expert</p>
+      <p class="ccb-rev-name"><a href="https://japlanease.com" target="_blank" rel="noopener">Helen Foster</a></p>
+      <p class="ccb-rev-brand">Japlanease</p>
+    </div>
+  </div>
+
+  <div class="ccb-tools">
+    <button class="ccb-btn" onclick="window.print()">Print or save as PDF</button>
+    <button class="ccb-btn ccb-btn-ghost" id="ccb-reset-japan">Clear checkmarks</button>
+    <span class="ccb-tip">Your checkmarks save on this device.</span>
+  </div>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">1</span>Before you go</h2>
+    <p class="ccb-sec-note">Things to set up, download, pack, or book before you leave home.</p>
+
+    <ul class="ccb-check">
+      <li>
+        <input type="checkbox" id="japan-1">
+        <label for="japan-1"><span class="ccb-lead">Bring yen and plan your ATM access.</span> Japan feels high-tech, so visitors are surprised that small restaurants, shrines, and shops may prefer cash. Use ATMs in convenience stores like 7-Eleven, Lawson and Family Mart, or Japan Post ATMs for foreign cards, and carry a coin pouch.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="japan-2">
+        <label for="japan-2"><span class="ccb-lead">Check allowed medications before you pack.</span> Some medications require a permit to bring into Japan, and one or two are not allowed in at all, even if you have a prescription or can buy them over the counter at home. Check the latest rules at <a href="https://www.ncd.mhlw.go.jp/en/application2.html" target="_blank" rel="noopener">the Japanese government's medication portal</a>.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="japan-3">
+        <label for="japan-3"><span class="ccb-lead">Register with Visit Japan Web.</span> This lets you complete your arrival information digitally and may speed up your entry. It is a free service. Japan is aiming to swap to a compulsory system called JESTA in 2028, so if you are planning ahead, keep an eye on this.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="japan-4">
+        <label for="japan-4"><span class="ccb-lead">Sort out transit cards and passes.</span> JR lines, private railways, subways, and buses may use different tickets, even inside one city. Get an IC card (like Suica, Pasmo or ICOCA) where possible and double-check whether your rail pass actually covers your route.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="japan-5">
+        <label for="japan-5"><span class="ccb-lead">Check hotel room size before booking.</span> Even nice hotels can feel compact compared with North American rooms. Pack lighter or book carefully if you have large luggage.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="japan-6">
+        <label for="japan-6"><span class="ccb-lead">Pack clean socks and easy-off shoes.</span> Traditional inns, temples, homes, fitting rooms, and some restaurants require removing shoes more often than visitors expect.</label>
+      </li>
+    </ul>
+
+    <div class="ccb-more">
+      <p class="ccb-more-h">For more info from Helen</p>
+      <ul>
+        <li><a href="https://japlanease.com/japan-airport-arrival-guide/" target="_blank" rel="noopener">Airport Arrival Guide: Everything to Think About</a></li>
+        <li><a href="https://japlanease.com/do-you-need-cash-in-japan/" target="_blank" rel="noopener">Do You Still Need Cash in Japan?</a></li>
+        <li><a href="https://japlanease.com/visit-japan-web-tips/" target="_blank" rel="noopener">How to Fill in Visit Japan Web</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">2</span>Once you're there</h2>
+
+    <ul class="ccb-facts">
+      <li><span class="ccb-lead">No tipping.</span> Tipping can confuse staff because good service is already expected and included in the price. Do not leave money on the table. A sincere thank-you is enough.</li>
+      <li><span class="ccb-lead">Public trash cans are scarce.</span> You may carry trash for hours. Keep a small bag for wrappers and bottles and dispose of it at your hotel or a convenience store.</li>
+      <li><span class="ccb-lead">Trains are very quiet.</span> Phone calls and loud conversation stand out. Silence your phone, keep your voice low, and step away for urgent calls.</li>
+      <li><span class="ccb-lead">Restaurant ordering can be unfamiliar.</span> Some casual places use vending-machine tickets, and many specialize in one narrow dish. Look for photos, plastic food displays, or a ticket machine near the entrance.</li>
+      <li><span class="ccb-lead">Eating while walking is uncommon.</span> Street food is usually eaten near the stall. Pause by the vendor or in the designated area, especially around markets and shrine streets.</li>
+      <li><span class="ccb-lead">Build extra time into major station transfers.</span> Large transit stations are their own navigation challenge.</li>
+      <li><span class="ccb-lead">Carry your passport with you at all times.</span> Photocopies are not acceptable.</li>
+    </ul>
+
+    <div class="ccb-more">
+      <p class="ccb-more-h">For more info from Helen</p>
+      <ul>
+        <li><a href="https://japlanease.com/food-ticket-machine-japan/" target="_blank" rel="noopener">How to Order from a Restaurant Ticket Machine</a></li>
+        <li><a href="https://japlanease.com/tipping-japan/" target="_blank" rel="noopener">Should You Tip in Japan</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">3</span>Entry requirements</h2>
+
+    <p class="ccb-asof">Requirements change, so confirm with your own government before you book.</p>
+
+    <ul class="ccb-gov">
+      <li><span class="ccb-ctry">United States</span><a href="https://travel.state.gov/en/international-travel/travel-advisories/japan.html" target="_blank" rel="noopener">travel.state.gov</a></li>
+      <li><span class="ccb-ctry">Canada</span><a href="https://travel.gc.ca/destinations/japan" target="_blank" rel="noopener">travel.gc.ca</a></li>
+      <li><span class="ccb-ctry">United Kingdom</span><a href="https://www.gov.uk/foreign-travel-advice/japan/entry-requirements" target="_blank" rel="noopener">gov.uk</a></li>
+      <li><span class="ccb-ctry">Australia</span><a href="https://www.smartraveller.gov.au/destinations/asia/japan" target="_blank" rel="noopener">smartraveller.gov.au</a></li>
+      <li><span class="ccb-ctry">New Zealand</span><a href="https://safetravel.govt.nz/japan" target="_blank" rel="noopener">safetravel.govt.nz</a>
+        <small>Safety advisories. For entry rules, check the destination's own immigration site.</small></li>
+    </ul>
+
+  </section>
+
+  <p class="ccb-foot">
+    <span class="ccb-checked">Checked by Helen Foster of Japlanease on 2 November 2026.</span>
+    Part of your First Class Pass &middot; DIY Trip Summit Asia 2027 &middot; Intentional Travelers
+  </p>
+
+</div>
+
+<script>
+(function () {
+  var KEY = 'ccb-japan-v1';
+  var scope = document.currentScript.previousElementSibling;
+  var boxes = document.querySelectorAll('.ccb-check input[id^="japan-"]');
+
+  function save() {
+    try {
+      var state = {};
+      boxes.forEach(function (x) { if (x.checked) state[x.id] = 1; });
+      localStorage.setItem(KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    boxes.forEach(function (x) { if (saved[x.id]) x.checked = true; });
+  } catch (e) {}
+
+  boxes.forEach(function (x) { x.addEventListener('change', save); });
+
+  var reset = document.getElementById('ccb-reset-japan');
+  if (reset) reset.addEventListener('click', function () {
+    boxes.forEach(function (x) { x.checked = false; });
+    save();
+  });
+})();
+</script>

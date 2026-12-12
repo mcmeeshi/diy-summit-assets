@@ -1,0 +1,453 @@
+<!-- ============================================================
+     TAIWAN - Country Confidence Brief
+     DIY Trip Summit Asia 2027 / First Class Pass
+     Generated from briefs-data.js - do not hand-edit, edit the source
+     ============================================================ -->
+<style>
+/* ============================================================
+   COUNTRY CONFIDENCE BRIEF - Learn lesson block
+   DIY Trip Summit Asia 2027 / First Class Pass
+   All styles scoped under .ccb- to prevent CSS leakage
+   ============================================================ */
+
+.ccb-wrap {
+  --ink: #313D41;
+  --ink-soft: #5a676b;
+  --rule: #dfe3e4;
+  --gold: #F3C180;
+  --gold-deep: #c9964d;
+  --blue: #657A9D;        /* brand blue: section numbers, headings, all links */
+  --blue-wash: #eef1f6;
+  --paper: #ffffff;
+  --warm-wash: #fdf6ea;
+
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 4px 48px;
+  font-size: 17.5px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+.ccb-wrap *, .ccb-wrap *::before, .ccb-wrap *::after { box-sizing: border-box; }
+
+/* ---------- masthead ---------- */
+.ccb-mast {
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+.ccb-eyebrow {
+  font-size: 11.5px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.ccb-title {
+  font-family: 'Aleo', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: 2.3rem;
+  line-height: 1.12;
+  margin: 0;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  gap: .4em;
+  flex-wrap: wrap;
+}
+.ccb-flag { font-size: 1.5rem; line-height: 1; }
+.ccb-standfirst {
+  margin: 10px 0 0;
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 54ch;
+}
+
+/* ---------- reviewer card ---------- */
+.ccb-reviewer {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: var(--warm-wash);
+  border-left: 4px solid var(--gold);
+  padding: 14px 18px;
+  margin: 0 0 30px;
+}
+.ccb-face {
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--gold);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Aleo', Georgia, serif;
+  font-size: 22px;
+  letter-spacing: .02em;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(49,61,65,.18);
+}
+.ccb-rev-meta { min-width: 0; }
+.ccb-rev-label {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+.ccb-rev-name {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}
+.ccb-rev-name a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+.ccb-rev-name a:hover { border-bottom-width: 2px; }
+.ccb-rev-brand { font-size: 14.5px; color: var(--ink-soft); margin: 1px 0 0; }
+.ccb-rev-date { font-size: 13px; color: var(--ink-soft); margin: 3px 0 0; font-style: italic; }
+
+/* ---------- sections ---------- */
+.ccb-sec { margin: 0 0 38px; }
+.ccb-h2 {
+  font-family: 'Aleo', Georgia, serif;
+  font-weight: 500;
+  font-size: 1.44rem;
+  color: var(--ink);
+  margin: 0 0 4px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--rule);
+}
+.ccb-h2 .ccb-num {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--blue);
+  width: 22px; height: 22px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 9px;
+  vertical-align: 3px;
+}
+.ccb-sec-note {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  margin: 9px 0 18px;
+}
+
+/* ---------- checklist ---------- */
+.ccb-check { list-style: none; margin: 0; padding: 0; }
+.ccb-check li {
+  display: flex;
+  gap: 13px;
+  padding: 13px 0;
+  border-bottom: 1px dotted var(--rule);
+  align-items: flex-start;
+}
+.ccb-check li:last-child { border-bottom: none; }
+.ccb-check input[type="checkbox"] {
+  flex: 0 0 22px;
+  width: 22px; height: 22px;
+  margin: 2px 0 0;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+.ccb-check label { cursor: pointer; }
+.ccb-check .ccb-lead { font-weight: 600; }
+.ccb-check input:checked + label { color: var(--ink-soft); }
+.ccb-check input:checked + label .ccb-lead { text-decoration: line-through; }
+
+/* ---------- plain list ---------- */
+.ccb-facts { list-style: none; margin: 0; padding: 0; }
+.ccb-facts li {
+  padding: 12px 0 12px 17px;
+  border-bottom: 1px dotted var(--rule);
+  position: relative;
+}
+.ccb-facts li:last-child { border-bottom: none; }
+.ccb-facts li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 21px;
+  width: 7px; height: 7px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+.ccb-facts .ccb-lead { font-weight: 600; }
+
+/* ---------- more info ---------- */
+.ccb-more {
+  background: var(--blue-wash);
+  padding: 15px 18px;
+  margin: 20px 0 0;
+  border-radius: 3px;
+}
+.ccb-more-h {
+  font-size: 11.5px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--blue);
+  margin: 0 0 9px;
+}
+.ccb-more ul { margin: 0; padding: 0; list-style: none; }
+.ccb-more li { padding: 4px 0 4px 15px; position: relative; font-size: 16px; }
+.ccb-more li::before {
+  content: "\2192";
+  position: absolute; left: 0; top: 4px;
+  color: var(--blue);
+  font-weight: 700;
+}
+.ccb-more a { color: var(--blue); text-decoration: none; border-bottom: 1px solid var(--blue); }
+.ccb-more a:hover { border-bottom-width: 2px; }
+.ccb-caveat { font-size: 13px; color: var(--ink-soft); font-style: italic; }
+
+/* inline links inside body copy */
+.ccb-check a, .ccb-facts a, .ccb-revnote a, .ccb-asof a {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid var(--blue);
+}
+.ccb-check a:hover, .ccb-facts a:hover, .ccb-revnote a:hover, .ccb-asof a:hover { border-bottom-width: 2px; }
+
+/* ---------- verify ---------- */
+.ccb-asof {
+  background: var(--warm-wash);
+  border: 1px solid #f0e0c2;
+  padding: 12px 15px;
+  font-size: 15px;
+  margin: 9px 0 16px;
+}
+.ccb-asof strong { font-weight: 600; }
+.ccb-gov { list-style: none; margin: 0; padding: 0; }
+.ccb-gov li {
+  padding: 9px 0;
+  border-bottom: 1px dotted var(--rule);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.ccb-gov li:last-child { border-bottom: none; }
+.ccb-gov .ccb-ctry {
+  flex: 0 0 142px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.ccb-gov a { color: var(--blue); text-decoration: none; border-bottom: 1px solid var(--blue); word-break: break-word; }
+.ccb-gov a:hover { border-bottom-width: 2px; }
+.ccb-gov small { display: block; color: var(--ink-soft); font-size: 13px; width: 100%; }
+
+.ccb-revnote {
+  border-left: 3px solid var(--blue);
+  padding: 2px 0 2px 15px;
+  margin: 20px 0 0;
+  font-size: 16px;
+}
+.ccb-revnote .ccb-more-h { color: var(--blue); margin-bottom: 5px; }
+
+/* ---------- utility bar ---------- */
+.ccb-tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 26px;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.ccb-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  border-radius: 4.5px;
+  padding: 9px 17px;
+  cursor: pointer;
+}
+.ccb-btn:hover { background: #eab66a; }
+.ccb-btn-ghost {
+  background: transparent;
+  border: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.ccb-btn-ghost:hover { background: #f6f7f7; }
+.ccb-tip { font-size: 13px; color: var(--ink-soft); }
+
+.ccb-foot {
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.ccb-foot .ccb-checked {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 560px) {
+  .ccb-wrap { font-size: 17px; padding: 0 2px 40px; }
+  .ccb-title { font-size: 1.85rem; }
+  .ccb-h2 { font-size: 1.28rem; }
+  .ccb-gov .ccb-ctry { flex: 0 0 100%; }
+  .ccb-reviewer { gap: 13px; padding: 13px 14px; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  .ccb-wrap { max-width: 100%; font-size: 11pt; color: #000; padding: 0; }
+  .ccb-tools { display: none !important; }
+  .ccb-title { font-size: 22pt; }
+  .ccb-h2 { font-size: 14pt; page-break-after: avoid; }
+  .ccb-sec { page-break-inside: avoid; margin-bottom: 20pt; }
+  .ccb-reviewer, .ccb-more, .ccb-asof { background: none !important; border-color: #999 !important; }
+  .ccb-more { border-left: 3px solid #999; padding-left: 12px; }
+  .ccb-check input[type="checkbox"] { -webkit-appearance: none; appearance: none; border: 1.5pt solid #000; border-radius: 2pt; }
+  .ccb-check input:checked + label .ccb-lead { text-decoration: none; }
+  a { color: #000; border-bottom: none !important; }
+}
+</style>
+
+<div class="ccb-wrap">
+
+  <header class="ccb-mast">
+    <p class="ccb-eyebrow">Country Confidence Brief &nbsp;&middot;&nbsp; First Class Pass</p>
+    <h1 class="ccb-title"><span class="ccb-flag">🇹🇼</span> Taiwan</h1>
+    <p class="ccb-standfirst">What catches North American travelers off guard, and what to do about it before you go.</p>
+  </header>
+
+  <div class="ccb-reviewer">
+    <img class="ccb-face" src="https://raw.githubusercontent.com/mcmeeshi/diy-summit-assets/main/images/speakers/Michelle%20Harding.jpg" alt="Michelle Harding">
+    <div class="ccb-rev-meta">
+      <p class="ccb-rev-label">Reviewed by a Taiwan expert</p>
+      <p class="ccb-rev-name"><a href="https://www.MDHardingTravelPhotography.com" target="_blank" rel="noopener">Michelle Harding</a></p>
+      <p class="ccb-rev-brand">MD Harding Travel Photography</p>
+    </div>
+  </div>
+
+  <div class="ccb-tools">
+    <button class="ccb-btn" onclick="window.print()">Print or save as PDF</button>
+    <button class="ccb-btn ccb-btn-ghost" id="ccb-reset-taiwan">Clear checkmarks</button>
+    <span class="ccb-tip">Your checkmarks save on this device.</span>
+  </div>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">1</span>Before you go</h2>
+    <p class="ccb-sec-note">Things to set up, download, pack, or book before you leave home.</p>
+
+    <ul class="ccb-check">
+      <li>
+        <input type="checkbox" id="taiwan-1">
+        <label for="taiwan-1"><span class="ccb-lead">Plan to carry small bills and coins.</span> The best night market food often comes from small stalls where cards are not accepted.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="taiwan-2">
+        <label for="taiwan-2"><span class="ccb-lead">Get an EasyCard or similar transit card on arrival.</span> It simplifies the MRT, buses, and many convenience store purchases.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="taiwan-3">
+        <label for="taiwan-3"><span class="ccb-lead">Ask your hotel or host how trash disposal works.</span> In some neighborhoods, garbage trucks play music and residents bring trash out at set times rather than leaving it outside.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="taiwan-4">
+        <label for="taiwan-4"><span class="ccb-lead">Look at the high-speed trains for travel between destinations.</span> They are regular and clean, and tickets can be bought in advance (less expensive) or at the train station on the day.</label>
+      </li>
+      <li>
+        <input type="checkbox" id="taiwan-5">
+        <label for="taiwan-5"><span class="ccb-lead">Stay flexible for weather conditions.</span> Earthquakes and heavy rain across Taiwan can affect travel plans.</label>
+      </li>
+    </ul>
+
+    <div class="ccb-more">
+      <p class="ccb-more-h">For more info from Michelle</p>
+      <ul>
+        <li><a href="https://www.mdhardingtravelphotography.com/post/2019/09/26/a-to-z-travel-blog-taiwan" target="_blank" rel="noopener">A to Z Travel Blog: Taiwan</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">2</span>Once you're there</h2>
+
+    <ul class="ccb-facts">
+      <li><span class="ccb-lead">MRT food and drink rules are strict.</span> Even small snacks or drinks are not allowed in paid areas. Finish food before entering the station gates and keep drinks sealed until you exit.</li>
+      <li><span class="ccb-lead">Convenience stores do almost everything.</span> They handle tickets, deliveries, bill payments, ATMs, and quick meals. Treat them as travel support hubs.</li>
+      <li><span class="ccb-lead">Receipts have lottery numbers.</span> Taiwan receipts can be entered in a government lottery, so do not toss them automatically. Donate them via the receipt boxes if you do not want them.</li>
+      <li><span class="ccb-lead">Temples are living religious spaces.</span> Many have incense, offerings, and worshippers. Move quietly, follow posted photo rules, do not block people praying, and dress modestly at major temples.</li>
+      <li><span class="ccb-lead">Night markets are crowded and cash-heavy.</span> Start with busy stalls that have high turnover.</li>
+      <li><span class="ccb-lead">Taroko to Alishan by taxi is an option.</span> If you are planning to visit Taroko National Park and would rather not backtrack, you can hire a local taxi company to take you via the mountain pass to Alishan.</li>
+    </ul>
+
+  </section>
+
+  <section class="ccb-sec">
+    <h2 class="ccb-h2"><span class="ccb-num">3</span>Entry requirements</h2>
+
+    <p class="ccb-asof">Requirements for Taiwan are different from mainland China. Requirements change, so confirm with your own government before you book.</p>
+
+    <ul class="ccb-gov">
+      <li><span class="ccb-ctry">United States</span><a href="https://travel.state.gov/en/international-travel/travel-advisories/taiwan.html" target="_blank" rel="noopener">travel.state.gov</a></li>
+      <li><span class="ccb-ctry">Canada</span><a href="https://travel.gc.ca/destinations/taiwan" target="_blank" rel="noopener">travel.gc.ca</a></li>
+      <li><span class="ccb-ctry">United Kingdom</span><a href="https://www.gov.uk/foreign-travel-advice/taiwan/entry-requirements" target="_blank" rel="noopener">gov.uk</a></li>
+      <li><span class="ccb-ctry">Australia</span><a href="https://www.smartraveller.gov.au/destinations/asia/taiwan" target="_blank" rel="noopener">smartraveller.gov.au</a></li>
+      <li><span class="ccb-ctry">New Zealand</span><a href="https://safetravel.govt.nz/taiwan" target="_blank" rel="noopener">safetravel.govt.nz</a>
+        <small>Safety advisories. For entry rules, check the destination's own immigration site.</small></li>
+    </ul>
+
+    <div class="ccb-revnote">
+      <p class="ccb-more-h">From our reviewer</p>
+      <p>Careful planning is required if you are thinking about traveling to China before or after Taiwan.</p>
+    </div>
+  </section>
+
+  <p class="ccb-foot">
+    <span class="ccb-checked">Checked by Michelle Harding of MD Harding Travel Photography on 10 December 2026.</span>
+    Part of your First Class Pass &middot; DIY Trip Summit Asia 2027 &middot; Intentional Travelers
+  </p>
+
+</div>
+
+<script>
+(function () {
+  var KEY = 'ccb-taiwan-v1';
+  var scope = document.currentScript.previousElementSibling;
+  var boxes = document.querySelectorAll('.ccb-check input[id^="taiwan-"]');
+
+  function save() {
+    try {
+      var state = {};
+      boxes.forEach(function (x) { if (x.checked) state[x.id] = 1; });
+      localStorage.setItem(KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    boxes.forEach(function (x) { if (saved[x.id]) x.checked = true; });
+  } catch (e) {}
+
+  boxes.forEach(function (x) { x.addEventListener('change', save); });
+
+  var reset = document.getElementById('ccb-reset-taiwan');
+  if (reset) reset.addEventListener('click', function () {
+    boxes.forEach(function (x) { x.checked = false; });
+    save();
+  });
+})();
+</script>
