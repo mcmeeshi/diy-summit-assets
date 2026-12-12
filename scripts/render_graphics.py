@@ -132,6 +132,8 @@ def speaker_card(s, ppl, day, theme, story=False):
 def label_for(p):
     if p["role"] == "host":
         return "Your Host"
+    if p.get("panel"):
+        return "Live Panelist"
     if p["role"] == "expert" and p["country"]:
         return f'{p["country"]} Expert'
     return p["brand"]
@@ -198,7 +200,7 @@ def build(repo, day):
     sched, d, ss, speakers = load(repo, day)
     theme = d["theme"]
     cards = {}
-    rows, singles_people, experts, hosts = [], [], [], []
+    rows, singles_people, experts, hosts, panelists = [], [], [], [], []
     for s in ss:
         ppl = [person(speakers, x, repo) for x in s["speakers"]]
         for p in ppl:
@@ -215,12 +217,22 @@ def build(repo, day):
                 sorted(ppl, key=lambda p: p["role"] != "host"), day, theme, 4, 124, 20, 17, brand_line=True)
             rows.append((s, ppl, "compilation"))
             experts += [p for p in ppl if p["role"] == "expert"]
+        elif s["kind"] == "live_panel":
+            for p in ppl:
+                if p["role"] != "host":
+                    p["panel"] = True
+                    panelists.append(p)
     sub = d["blurb"].split(". ")[0].split(" with ")[0].rstrip(".") + "."
     live = d.get("live_call", {})
-    live_line = f"Plus a live {('kickoff call' if day == 1 else 'session')} on Zoom with Jedd & Michelle"
+    if panelists:
+        names = [p["name"] for p in panelists]
+        who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " & " + names[-1]
+        live_line = f"Plus a live Zoom panel with {who}"
+    else:
+        live_line = f"Plus a live {('kickoff call' if day == 1 else 'session')} on Zoom with Jedd & Michelle"
     cards[f"day{day}-lineup"] = lineup_card(rows, day, theme, sub, live_line)
     seen, everyone = set(), []
-    for p in hosts + singles_people + experts:
+    for p in hosts + singles_people + experts + panelists:
         if p["slug"] not in seen:
             seen.add(p["slug"]); everyone.append(p)
     n = len(everyone)
