@@ -48,3 +48,28 @@ only and no entry requirements, so its row gets a standing footnote.
 Replace the array in `briefs-data.js` and rebuild. Template, CSS and government
 link logic need no changes as long as the destinations are countries with slugs
 the five government sites recognise.
+
+## Next cycle: what to prepare, and the prompt
+
+**Prepare three things**
+
+1. A research doc of what catches travelers off guard, one section per country.
+2. One destination expert per country who agrees to review. Their headshot goes
+   in `images/speakers/` as `firstname-lastname.jpg`.
+3. The reviewed docs back from them, with your edits applied.
+
+**Then prompt**
+
+> Rebuild the Country Confidence Briefs for <region> <year>.
+> Reviewed docs: <Drive folder link>. Headshots are already in
+> diy-summit-assets/images/speakers.
+> Rewrite briefs-data.js from the reviewed docs, re-verify the five government
+> entry links per country, run build.js, and give me the Learn blocks plus the
+> Airtable CSV.
+
+**Rules worth restating in the prompt if they drift**
+
+- "accurate as of <month year>" only in briefs that state a real entry requirement
+- reviewer name, brand, link and headshot at the top; review date in the footer
+- resources grouped under "For more info" per section, never inline
+- no "not this, but this" phrasing
