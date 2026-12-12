@@ -24,6 +24,11 @@ import argparse, html, json, os, re
 from playwright.sync_api import sync_playwright
 
 HOST_BRAND = "Intentional Travelers"
+# Graphics-only brand names, by speaker slug. Used over the Airtable brand.
+BRAND_OVERRIDES = {
+    "daniel-burnham": "Daily Drop",
+    "john-and-kate": "Full-time travelers",
+}
 SUMMIT_DATES = "Jan 12–14, 2027"
 CTA = "Save your free seat at diytripsummit.com ›"
 BLUE, LIME, GOLD, INK, OFF = "#4e6180", "#D4E17D", "#F2C181", "#313D41", "#f6f5f3"
@@ -49,7 +54,7 @@ def load(repo, day):
 def person(speakers, slug, repo):
     p = speakers.get(slug, {"name": slug, "brand": "", "role": "speaker", "country": ""})
     photo = os.path.join(repo, "images", "speakers", slug + ".jpg")
-    brand = HOST_BRAND if p.get("role") == "host" else p.get("brand", "")
+    brand = HOST_BRAND if p.get("role") == "host" else BRAND_OVERRIDES.get(slug, p.get("brand", ""))
     return {"slug": slug, "name": p["name"], "brand": brand, "role": p.get("role", ""),
             "country": p.get("country", ""),
             "photo": "file://" + photo if os.path.exists(photo) else ""}
@@ -132,8 +137,6 @@ def speaker_card(s, ppl, day, theme, story=False):
 def label_for(p):
     if p["role"] == "host":
         return "Your Host"
-    if p.get("panel"):
-        return "Live Panelist"
     if p["role"] == "expert" and p["country"]:
         return f'{p["country"]} Expert'
     return p["brand"]
@@ -191,8 +194,12 @@ def lineup_card(rows, day, theme, sub, live_line):
             f'<div id="fit" style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:0 64px">'
             f'{items}</div>'
             f'<div style="height:130px;flex-shrink:0;background:{LIME};display:flex;flex-direction:column;align-items:center;'
-            f'justify-content:center;gap:8px"><div style="font-size:24px;font-weight:700">{e(live_line)}</div>'
-            f'<div style="font-size:24px;font-weight:600">{e(SUMMIT_DATES)} · {e(CTA)}</div></div>')
+            f'justify-content:center;gap:8px">'
+            + (f'<div style="font-size:24px;font-weight:700">{e(live_line)}</div>'
+               f'<div style="font-size:24px;font-weight:600">{e(SUMMIT_DATES)} · {e(CTA)}</div>' if live_line else
+               f'<div style="font-size:26px;font-weight:800;letter-spacing:.04em">{e(SUMMIT_DATES)} · Free online summit</div>'
+               f'<div style="font-size:24px;font-weight:600">{e(CTA)}</div>')
+            + '</div>')
     return page(1080, 1350, body)
 
 
@@ -224,12 +231,8 @@ def build(repo, day):
                     panelists.append(p)
     sub = d["blurb"].split(". ")[0].split(" with ")[0].rstrip(".") + "."
     live = d.get("live_call", {})
-    if panelists:
-        names = [p["name"] for p in panelists]
-        who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " & " + names[-1]
-        live_line = f"Plus a live Zoom panel with {who}"
-    else:
-        live_line = f"Plus a live {('kickoff call' if day == 1 else 'session')} on Zoom with Jedd & Michelle"
+    # Day 1's kickoff call is named; panel days leave the live session off the lineup.
+    live_line = "Plus a live kickoff call on Zoom with Jedd & Michelle" if day == 1 else ""
     cards[f"day{day}-lineup"] = lineup_card(rows, day, theme, sub, live_line)
     seen, everyone = set(), []
     for p in hosts + singles_people + experts + panelists:
