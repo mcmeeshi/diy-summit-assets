@@ -437,7 +437,6 @@
 <script>
 (function () {
   var KEY = 'ccb-japan-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="japan-"]');
 
   function save() {

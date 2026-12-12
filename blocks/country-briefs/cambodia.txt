@@ -441,7 +441,6 @@
 <script>
 (function () {
   var KEY = 'ccb-cambodia-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="cambodia-"]');
 
   function save() {

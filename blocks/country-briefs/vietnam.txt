@@ -428,7 +428,6 @@
 <script>
 (function () {
   var KEY = 'ccb-vietnam-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="vietnam-"]');
 
   function save() {

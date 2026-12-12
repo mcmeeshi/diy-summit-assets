@@ -436,7 +436,6 @@
 <script>
 (function () {
   var KEY = 'ccb-thailand-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="thailand-"]');
 
   function save() {

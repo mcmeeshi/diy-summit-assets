@@ -147,7 +147,6 @@ ${b.entryNote ? `
 <script>
 (function () {
   var KEY = 'ccb-${b.slug}-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="${b.slug}-"]');
 
   function save() {

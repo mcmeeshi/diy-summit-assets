@@ -446,7 +446,6 @@
 <script>
 (function () {
   var KEY = 'ccb-hong-kong-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="hong-kong-"]');
 
   function save() {

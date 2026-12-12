@@ -427,7 +427,6 @@
 <script>
 (function () {
   var KEY = 'ccb-singapore-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="singapore-"]');
 
   function save() {

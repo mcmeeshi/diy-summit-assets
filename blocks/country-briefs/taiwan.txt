@@ -427,7 +427,6 @@
 <script>
 (function () {
   var KEY = 'ccb-taiwan-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="taiwan-"]');
 
   function save() {

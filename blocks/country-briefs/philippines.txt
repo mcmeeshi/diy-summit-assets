@@ -426,7 +426,6 @@
 <script>
 (function () {
   var KEY = 'ccb-philippines-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="philippines-"]');
 
   function save() {

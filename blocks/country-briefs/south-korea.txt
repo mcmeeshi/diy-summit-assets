@@ -429,7 +429,6 @@
 <script>
 (function () {
   var KEY = 'ccb-south-korea-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="south-korea-"]');
 
   function save() {

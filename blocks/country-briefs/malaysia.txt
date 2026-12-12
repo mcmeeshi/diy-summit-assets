@@ -442,7 +442,6 @@
 <script>
 (function () {
   var KEY = 'ccb-malaysia-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="malaysia-"]');
 
   function save() {

@@ -440,7 +440,6 @@
 <script>
 (function () {
   var KEY = 'ccb-laos-v1';
-  var scope = document.currentScript.previousElementSibling;
   var boxes = document.querySelectorAll('.ccb-check input[id^="laos-"]');
 
   function save() {
