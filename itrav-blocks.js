@@ -67,7 +67,7 @@
     ".itrav-card{text-align:center;}",
     ".itrav-photo,.itrav-initials{width:100px;height:100px;border-radius:50%;margin:0 auto 12px;display:block;border:3px solid #657a9d;}",
     ".itrav-photo{object-fit:cover;object-position:center top;}",
-    ".itrav-photo.itrav-photo-logo{object-fit:contain;object-position:center;background:#fff;padding:12px;box-sizing:border-box;}",
+    ".itrav-photo.itrav-photo-logo{object-fit:contain;object-position:center;border:0;border-radius:0;background:none;}",
     ".itrav-initials{background:#657a9d;color:#fff;font-family:inherit;font-size:30px;font-weight:700;line-height:94px;letter-spacing:1px;}",
     ".itrav-card-name{font-family:inherit;font-size:16px;font-weight:700;color:#657a9d;margin:0 0 2px;line-height:1.3;}",
     ".itrav-card-brand{font-family:inherit;font-size:13px;color:#888;margin:0 0 7px;line-height:1.3;}",
