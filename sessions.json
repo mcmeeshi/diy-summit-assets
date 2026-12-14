@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -48,7 +48,7 @@
       "kind": "compilation",
       "sort_rank": 0,
       "display_order": 15,
-      "page_url": "https://diytripsummit.com/michelle-day-1",
+      "page_url": "https://diytripsummit.com/destination-experts-day-1",
       "speakers": [
         "michelle-chang",
         "jaclynn-seah",
@@ -910,7 +910,14 @@
           "social": "https://facebook.com/geeksontour"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "One Year Premium Membership",
+          "image": "1yr member logo.jpg",
+          "brand": "Geeks on Tour",
+          "description_html": "<p>If you’re a traveler and you want to make better use of your technology, you’re gonna love our library of Guides, Podcasts, Articles, and Tutorial Videos. As a premium member you get access to all of the content on the website, plus you receive at least 2 special tech tips each month and are invited to private Zoom meetings.</p>"
+        }
+      ]
     },
     {
       "id": "recmoydtYl5RFluce",

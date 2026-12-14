@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -52,6 +52,16 @@
       "airtable_id": "recZbQMejro562AAi"
     },
     {
+      "title": "Southeast Asia's Hidden Gems",
+      "image": "vanderlustjourney-SEA_hiddengems.png",
+      "brand": "VanderlustJourney",
+      "category": "Destination",
+      "sponsor": false,
+      "rank": 20,
+      "description_html": "<p>Discover a different side of Southeast Asia with this practical travel guide featuring 10 lesser-known destinations across Cambodia, Laos, Thailand, Vietnam, Malaysia and Indonesia.</p><p>Inside you'll find:</p><ul><li>Inspiring destinations beyond the usual tourist trail</li><li>Practical tips on getting there, where to stay and what to do</li><li>Vegan travel tips and food recommendations</li><li>Responsible tourism advice and ethical wildlife experiences</li><li>First-hand experiences, recommendations and planning insights</li></ul><p>Created by fellow travellers, this guide helps you explore Southeast Asia more consciously, travel a little slower and discover places worth going the extra mile for.</p>",
+      "airtable_id": "recEeibNdWf98gxkh"
+    },
+    {
       "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
       "image": "theoccasionaltraveller-discountedhourlyrateSG.jpg",
       "brand": "The Occasional Traveller",
@@ -70,6 +80,16 @@
       "rank": 30,
       "description_html": "<p>This printable or digital planner helps you organise your trip to Japan, step by step.</p><ul><li>Planning sheets</li><li>Where to Stay</li><li>Sightseeing tips for Tokyo, Kyoto and Osaka</li><li>Itinerary Suggestions</li><li>Train Tips</li><li>And more</li><li>Plus two bonus planners - Packing List and Japanese Food Guide.</li><li>Google Docs format allows you to print your guide or fill it out online.</li></ul>",
       "airtable_id": "recSCE30xDVVJSvgE"
+    },
+    {
+      "title": "One Year Premium Membership",
+      "image": "1yr member logo.jpg",
+      "brand": "Geeks on Tour",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 30,
+      "description_html": "<p>If you’re a traveler and you want to make better use of your technology, you’re gonna love our library of Guides, Podcasts, Articles, and Tutorial Videos. As a premium member you get access to all of the content on the website, plus you receive at least 2 special tech tips each month and are invited to private Zoom meetings.</p>",
+      "airtable_id": "recI3ca0olvSb8S3G"
     },
     {
       "title": "Your First Solo Trip After 50 — The Complete Plan",
@@ -125,11 +145,21 @@
       "title": "50% off",
       "image": "2.jpg",
       "brand": "Travelynne",
-      "category": "",
+      "category": "Discount",
       "sponsor": false,
-      "rank": null,
+      "rank": 80,
       "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p><p>Don't miss out - book before February 2, 2027, to access this limited-time price.</p>",
       "airtable_id": "receoSaleHGgzaphy"
+    },
+    {
+      "title": "Deep Travel Journal",
+      "image": "Deep travel journal.png",
+      "brand": "Growing Global Citizens",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 80,
+      "description_html": "<p>This 80+ page printable travel journal is made to help you travel better.  Prepare for your trip with books and movies to learn about the country, create your packing list and map out your travels.  Once you're off keep track of cultural differences, similarities and instances of culture shock. There are both structured and unstructured daily journal pages so you can journal whichever way you prefer.</p>",
+      "airtable_id": "recTyovPzbIZ28rqu"
     }
   ]
 }
