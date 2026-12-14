@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-28",
+  "updated": "2026-12-14",
   "cycle": "2027",
   "region": "Asia",
   "cta": {
@@ -67,6 +67,13 @@
     }
   ],
   "compilation_intro": "In one action-packed presentation, you'll hear short and actionable tips from the following Destination Experts",
+  "compilation_card": {
+    "image": "images/summit-logo.png",
+    "name": "{count} Destination Experts",
+    "brand": "",
+    "alt": "DIY Trip Summit",
+    "_note": "Schedule blocks (registration, waitlist, schedule pages) show each Destination Expert compilation as ONE card with this image instead of the host's headshot. {count} = number of experts in the session. Remove this section to go back to the host's own card. If the image file is missing, the card falls back to the host's headshot."
+  },
   "directory": {
     "expert_label": "{country} Expert",
     "bio_label": "Get to know {name}",

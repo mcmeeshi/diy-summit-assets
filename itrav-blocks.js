@@ -67,6 +67,7 @@
     ".itrav-card{text-align:center;}",
     ".itrav-photo,.itrav-initials{width:100px;height:100px;border-radius:50%;margin:0 auto 12px;display:block;border:3px solid #657a9d;}",
     ".itrav-photo{object-fit:cover;object-position:center top;}",
+    ".itrav-photo.itrav-photo-logo{object-fit:contain;object-position:center;background:#fff;padding:12px;box-sizing:border-box;}",
     ".itrav-initials{background:#657a9d;color:#fff;font-family:inherit;font-size:30px;font-weight:700;line-height:94px;letter-spacing:1px;}",
     ".itrav-card-name{font-family:inherit;font-size:16px;font-weight:700;color:#657a9d;margin:0 0 2px;line-height:1.3;}",
     ".itrav-card-brand{font-family:inherit;font-size:13px;color:#888;margin:0 0 7px;line-height:1.3;}",
@@ -345,8 +346,13 @@
     if (!path) {
       return '<div class="itrav-initials" aria-hidden="true">' + esc(initials(s.name)) + "</div>";
     }
-    return '<img class="itrav-photo" src="' + BASE + esc(path) + '" alt="' + esc(s.name) +
-           '" loading="lazy" data-initials="' + esc(initials(s.name)) + '">';
+    /* logo: a summit logo standing in for a person (the compilation card).
+       It is contained rather than cropped, and falls back to s.fallback
+       (the host's headshot) if the logo file is not in the repo yet. */
+    return '<img class="itrav-photo' + (s.logo ? " itrav-photo-logo" : "") + '" src="' + BASE + esc(path) +
+           '" alt="' + esc(s.alt || s.name) + '" loading="lazy"' +
+           (s.fallback ? ' data-fallback="' + BASE + esc(s.fallback) + '"' : "") +
+           ' data-initials="' + esc(s.initials || initials(s.name)) + '">';
   }
 
   /* Image load errors do not bubble, but they do capture - so one listener on
@@ -356,6 +362,13 @@
     el.addEventListener("error", function (ev) {
       var img = ev.target;
       if (!img || img.tagName !== "IMG") return;
+      var next = img.getAttribute("data-fallback");
+      if (next) {
+        img.removeAttribute("data-fallback");
+        img.classList.remove("itrav-photo-logo");
+        img.src = next;
+        return;
+      }
       var div;
       if (img.classList.contains("itrav-photo")) {
         div = document.createElement("div");
@@ -477,11 +490,32 @@
           entries.push({ person: p, title: sess.title, rank: sess.sort_rank, ord: sess.display_order });
         });
       });
+      /* With schedule.json -> compilation_card set, the session shows as ONE
+         card with the summit logo instead of a card per host, so a host who
+         also gives a talk that day is not pictured twice in a row. */
+      var compCard = sched.compilation_card;
       comps.forEach(function (sess) {
-        lookup(sess.speakers).forEach(function (p) {
-          if (p.role !== "expert") {
-            entries.push({ person: p, title: sess.title, rank: sess.sort_rank, ord: sess.display_order });
-          }
+        var cast = lookup(sess.speakers);
+        var hosts = cast.filter(function (p) { return p.role !== "expert"; });
+        if (compCard && compCard.image) {
+          var n = cast.length - hosts.length;
+          var name = String(compCard.name || "").replace("{count}", n ? String(n) : "").replace(/^\s+/, "");
+          entries.push({
+            person: {
+              name: name,
+              brand: compCard.brand || "",
+              photo: compCard.image,
+              logo: true,
+              alt: compCard.alt || "DIY Trip Summit",
+              fallback: hosts.length ? "images/speakers/" + hosts[0].slug + ".jpg" : "",
+              initials: hosts.length ? initials(hosts[0].name) : initials(name)
+            },
+            title: sess.title, rank: sess.sort_rank, ord: sess.display_order
+          });
+          return;
+        }
+        hosts.forEach(function (p) {
+          entries.push({ person: p, title: sess.title, rank: sess.sort_rank, ord: sess.display_order });
         });
       });
       /* Display Order from Airtable wins. Blank falls back to the old
