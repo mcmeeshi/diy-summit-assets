@@ -1035,7 +1035,18 @@
   function fitHeight(el) {
     var frame = null;
     try { frame = window.frameElement; } catch (e) { frame = null; }
-    var mode = frame ? "frame" : (window.self !== window.top ? "foreign-frame" : "page");
+    var sameOriginFrame = !!frame;
+    /* Frame mode is only for a frame that holds just this block (an HTML
+       element rendered in its own iframe). A page builder's editor shows the
+       whole page inside a preview frame; resizing that frame to the page
+       height breaks scrolling in the editor (seen in Squarespace and the
+       Thrivepages mobile preview), so a frame holding a full page is
+       treated as a normal page. */
+    if (frame) {
+      var pageH = document.documentElement.scrollHeight;
+      if (frame.id === "sqs-site-frame" || pageH > el.offsetHeight + 600) frame = null;
+    }
+    var mode = frame ? "frame" : (window.self !== window.top && !sameOriginFrame ? "foreign-frame" : "page");
     if (mode === "foreign-frame") {
       console.warn("itrav-blocks: inside a frame this page cannot resize; set the box height by hand");
       return;
