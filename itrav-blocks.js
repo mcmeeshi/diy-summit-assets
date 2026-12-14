@@ -355,6 +355,27 @@
            ' data-initials="' + esc(s.initials || initials(s.name)) + '">';
   }
 
+  /* The stand-in "person" for a Destination Expert compilation when
+     schedule.json -> compilation_card has an image: the summit logo, with
+     the host's headshot as the fallback while the logo is not uploaded.
+     Returns null when the card is not configured. */
+  function compilationLogo(sess, people, compCard) {
+    if (!compCard || !compCard.image) return null;
+    var cast = (sess.speakers || []).map(function (sl) { return people[sl]; }).filter(Boolean);
+    var hosts = cast.filter(function (p) { return p.role !== "expert"; });
+    var n = cast.length - hosts.length;
+    var name = String(compCard.name || "").replace("{count}", n ? String(n) : "").replace(/^\s+/, "");
+    return {
+      name: name,
+      brand: compCard.brand || "",
+      photo: compCard.image,
+      logo: true,
+      alt: compCard.alt || "DIY Trip Summit",
+      fallback: hosts.length ? "images/speakers/" + hosts[0].slug + ".jpg" : "",
+      initials: hosts.length ? initials(hosts[0].name) : initials(name)
+    };
+  }
+
   /* Image load errors do not bubble, but they do capture - so one listener on
      the block catches every missing headshot or bonus image without any
      inline handler. */
@@ -493,28 +514,13 @@
       /* With schedule.json -> compilation_card set, the session shows as ONE
          card with the summit logo instead of a card per host, so a host who
          also gives a talk that day is not pictured twice in a row. */
-      var compCard = sched.compilation_card;
       comps.forEach(function (sess) {
-        var cast = lookup(sess.speakers);
-        var hosts = cast.filter(function (p) { return p.role !== "expert"; });
-        if (compCard && compCard.image) {
-          var n = cast.length - hosts.length;
-          var name = String(compCard.name || "").replace("{count}", n ? String(n) : "").replace(/^\s+/, "");
-          entries.push({
-            person: {
-              name: name,
-              brand: compCard.brand || "",
-              photo: compCard.image,
-              logo: true,
-              alt: compCard.alt || "DIY Trip Summit",
-              fallback: hosts.length ? "images/speakers/" + hosts[0].slug + ".jpg" : "",
-              initials: hosts.length ? initials(hosts[0].name) : initials(name)
-            },
-            title: sess.title, rank: sess.sort_rank, ord: sess.display_order
-          });
+        var logo = compilationLogo(sess, people, sched.compilation_card);
+        if (logo) {
+          entries.push({ person: logo, title: sess.title, rank: sess.sort_rank, ord: sess.display_order });
           return;
         }
-        hosts.forEach(function (p) {
+        lookup(sess.speakers).filter(function (p) { return p.role !== "expert"; }).forEach(function (p) {
           entries.push({ person: p, title: sess.title, rank: sess.sort_rank, ord: sess.display_order });
         });
       });
@@ -677,8 +683,10 @@
             esc(cfg.watch_label || "Watch") + "</a>"
         : '<span class="itrav-watch itrav-soon">' +
             esc(cfg.soon_label || "Coming soon") + "</span>";
+      var face = sess.kind === "compilation" && compilationLogo(sess, people, sched.compilation_card);
+      if (!face && cast.length) face = cast[0];
       return '<div class="itrav-row">' +
-               (showPhotos && cast.length ? avatar(cast[0]) : "") +
+               (showPhotos && face ? avatar(face) : "") +
                '<div class="itrav-row-main">' +
                  '<p class="itrav-row-title">' + esc(sess.title) + "</p>" +
                  (joined ? '<p class="itrav-row-by">with <strong>' + esc(joined) + "</strong></p>" : "") +
