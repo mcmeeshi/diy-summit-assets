@@ -70,7 +70,7 @@
   "compilation_card": {
     "image": "images/summit-logo.png",
     "name": "{count} Destination Experts",
-    "brand": "",
+    "brand": "See speakers below",
     "alt": "DIY Trip Summit",
     "_note": "Schedule blocks (registration, waitlist, schedule pages) show each Destination Expert compilation as ONE card with this image instead of the host's headshot, and day pages use it as that session's row image. {count} = number of experts in the session. Remove this section to go back to the host's own card and photo. If the image file is missing, the host's headshot shows instead."
   },
