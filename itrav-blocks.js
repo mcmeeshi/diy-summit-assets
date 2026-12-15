@@ -1083,7 +1083,13 @@
         if (pos === "absolute" || pos === "fixed") continue;
         var r = p.getBoundingClientRect();
         if (r.bottom >= bottom - 1) continue;
-        p.style.setProperty("min-height", Math.ceil(bottom - r.top + 40) + "px", "important");
+        /* Thrivepages shrinks the page on phones with CSS zoom, so on-screen
+           sizes are smaller than the CSS pixels min-height is set in.
+           Divide by the zoom (on-screen height / CSS height) or the section
+           only grows about half as much as it needs to. */
+        var z = p.offsetHeight ? r.height / p.offsetHeight : 1;
+        if (!(z > 0) || !isFinite(z)) z = 1;
+        p.style.setProperty("min-height", Math.ceil((bottom - r.top) / z + 40) + "px", "important");
         grown.push(p);
       }
     }
