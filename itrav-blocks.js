@@ -1244,7 +1244,15 @@
   function start() {
     boot();
     watch();
-    window.addEventListener("resize", fixZoomedEmbeds);   // rotating the phone changes the zoom
+    /* Rotating the phone changes the zoom, and Safari can fire resize before
+       Thrivepages has applied the new zoom, so check again once it settles. */
+    function refitEmbeds() {
+      fixZoomedEmbeds();
+      setTimeout(fixZoomedEmbeds, 300);
+      setTimeout(fixZoomedEmbeds, 1000);
+    }
+    window.addEventListener("resize", refitEmbeds);
+    window.addEventListener("orientationchange", refitEmbeds);
   }
 
   if (document.readyState === "loading") {
