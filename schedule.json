@@ -14,6 +14,10 @@
       "href": "https://diy-trip-summit.ck.page/6dad53ca77",
       "formkit_uid": "6dad53ca77"
     },
+    "fb": {
+      "href": "https://diy-trip-summit.kit.com/8fa99ad59d",
+      "formkit_uid": "8fa99ad59d"
+    },
     "_note": "Alternatives a page can pick with data-cta=\"<name>\" on the schedule block. Only the fields that differ are needed; the rest come from cta. Keep waitlist here while the waitlist page and the registration page run side by side."
   },
   "placeholders": {
