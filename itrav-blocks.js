@@ -1047,6 +1047,11 @@
       if (frame.id === "sqs-site-frame" || pageH > el.offsetHeight + 600) frame = null;
     }
     var mode = frame ? "frame" : (window.self !== window.top && !sameOriginFrame ? "foreign-frame" : "page");
+    /* A cross-origin frame that holds a whole page (the Thrivepages editor
+       preview, served from another domain) can't be resized from in here,
+       but nothing needs it to be: the page inside it can still grow its own
+       sections, the same as on the live page. */
+    if (mode === "foreign-frame" && document.documentElement.scrollHeight > el.offsetHeight + 600) mode = "page";
     if (mode === "foreign-frame") {
       console.warn("itrav-blocks: inside a frame this page cannot resize; set the box height by hand");
       return;
