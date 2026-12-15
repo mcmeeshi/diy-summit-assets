@@ -1175,7 +1175,27 @@
     });
   }
 
+  /* ScreenPal videos on Thrivepages phone layouts. Thrivepages shrinks the
+     whole page with CSS zoom (0.8125 on a 390px iPhone). Safari applies that
+     zoom to the video's own page as well as to its box, so the player only
+     fills the top-left corner of the box. Giving the iframe the opposite zoom
+     cancels it inside the player while the box keeps its size. Chrome draws
+     these correctly either way, so the counter-zoom is harmless there. */
+  function fixZoomedEmbeds() {
+    var frames = document.querySelectorAll('iframe[src*="screenpal.com"]');
+    for (var i = 0; i < frames.length; i++) {
+      var f = frames[i], z = 1, p = f.parentElement;
+      for (; p; p = p.parentElement) {
+        var v = parseFloat(window.getComputedStyle(p).zoom);
+        if (v > 0 && isFinite(v)) z *= v;
+      }
+      if (Math.abs(z - 1) > 0.01) f.style.setProperty("zoom", String(1 / z), "important");
+      else f.style.removeProperty("zoom");
+    }
+  }
+
   function boot() {
+    fixZoomedEmbeds();
     /* data-itrav-done stops a block rendering twice if the loader ends up on
        a page more than once. */
     var blocks = findBlocks();
@@ -1221,7 +1241,11 @@
     setTimeout(function () { obs.disconnect(); }, 60000);
   }
 
-  function start() { boot(); watch(); }
+  function start() {
+    boot();
+    watch();
+    window.addEventListener("resize", fixZoomedEmbeds);   // rotating the phone changes the zoom
+  }
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", start);
