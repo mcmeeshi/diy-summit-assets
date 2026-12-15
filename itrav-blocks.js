@@ -1065,9 +1065,13 @@
     }
 
     /* Gives each in-flow ancestor that ends above `bottom` a min-height
-       that reaches it, nearest first, stopping at the first one that already
-       contains it. min-height never shrinks a box below its own height, and
-       the previous fit's values are cleared first so Show less can shrink. */
+       that reaches it, nearest first. An ancestor that already contains it
+       is skipped, not a stopping point: in Thrivepages the HTML element's
+       own wrapper grows with the block but the box and section above it are
+       sized by the section's grid and don't. Once a section grows, every
+       ancestor above it contains the block, so nothing higher is touched.
+       min-height never shrinks a box below its own height, and the previous
+       fit's values are cleared first so Show less can shrink. */
     function growToContain(node, bottom) {
       var win = node.ownerDocument.defaultView;
       var grown = node._itravGrown || (node._itravGrown = []);
@@ -1078,7 +1082,7 @@
         var pos = win.getComputedStyle(p).position;
         if (pos === "absolute" || pos === "fixed") continue;
         var r = p.getBoundingClientRect();
-        if (r.bottom >= bottom - 1) break;
+        if (r.bottom >= bottom - 1) continue;
         p.style.setProperty("min-height", Math.ceil(bottom - r.top + 40) + "px", "important");
         grown.push(p);
       }
