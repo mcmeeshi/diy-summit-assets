@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -12,7 +12,7 @@
     "video_id": "Screenpal video ID from 'Screenpal Video' in Presentation Topics. Empty = 'video coming soon'.",
     "video_ratio": "Aspect ratio from the pasted embed code, if it had one; the player defaults to 16:9.",
     "description_html": "Video Submissions Description, converted from rich text. On a compilation, the host's submission.",
-    "presenters": "One per speaker: their free gift (Freebie title + Freebie Link), Website and Social Media from their own Video Submission. No gift = a Learn more button to their website.",
+    "presenters": "One per speaker: their free gift (Freebie button text, else Freebie title, + Freebie Link), Website and Social Media from their own Video Submission. No gift = a Learn more button to their website.",
     "bonuses": "Their approved First Class Pass bonuses, matched to the speaker by email, then name, then brand."
   },
   "sessions": [
@@ -29,14 +29,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>If you have been dreaming about traveling to a new country in Asia but a part of you is not sure whether you could do it on your own, this session is for you.</p><p>Your summit host, Michelle, walks through what's easy to DIY in Asia and where it gets difficult, the types of support available, and how to find the right combination of independent travel and guidance to suit your own preferences and needs.</p><p>DIY travel in Asia might be more doable than you think - because Do It Yourself does not mean going at it alone.</p>",
       "presenters": [
         {
           "slug": "michelle-chang",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Tour Interest Form",
+          "gift_url": "https://airtable.com/appvzeQ1TBv5MC1sW/shrTxnAMOLhm8QGCu",
           "website": "https://intentionaltravelers.com",
-          "social": ""
+          "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
       "bonuses": []
@@ -83,7 +83,7 @@
         },
         {
           "slug": "paula-morgan",
-          "gift_title": "Thailand 4 Day Taster - One Day Itineraries for 4 Popular Destinations",
+          "gift_title": "Thailand 4 Day Taster",
           "gift_url": "https://thailandawaits.com/itinerary_download/",
           "website": "https://thailandawaits.com",
           "social": "https://www.facebook.com/groups/thailandawaits"
@@ -132,7 +132,7 @@
         },
         {
           "slug": "tanya-korteling",
-          "gift_title": "Button text: Get Your Free Cambodia Itinerary & Checklist  Virtual Gift Bag title: 10-Day Cambodia Itinerary, with Optional 4-Day Island Extension & Interactive Planning Checklist",
+          "gift_title": "Cambodia Itinerary & Checklist",
           "gift_url": "https://mailchi.mp/abaaa452566b/tm8jyngwct",
           "website": "https://www.cantravelwilltravel.com",
           "social": "https://instagram.com/cantravelwilltravel"
@@ -142,7 +142,7 @@
           "gift_title": "Your Free Guide to Malaysia",
           "gift_url": "https://canva.link/lfmkderhfu12bwf",
           "website": "https://malaysia.travel",
-          "social": "https://@malaysianorthamerica"
+          "social": "https://instagram.com/malaysianorthamerica"
         },
         {
           "slug": "dave-and-abby",
@@ -190,7 +190,7 @@
       "presenters": [
         {
           "slug": "tracy-and-doug-collins",
-          "gift_title": "Button: Free Asia Route Planner Gift bag: The Asia Route Planner: a 7-page printable to sketch your multi-country Asia route",
+          "gift_title": "Asia Route Planner",
           "gift_url": "https://uktravelplanning.kit.com/asia-route-planner",
           "website": "https://globaltravelplanning.com",
           "social": "https://instagram.com/globaltravelplanning"
@@ -311,7 +311,7 @@
       "presenters": [
         {
           "slug": "erin-holmes",
-          "gift_title": "Yes SEND ME THE FOOD",
+          "gift_title": "Southeast Asia Foodie Cheat Sheet",
           "gift_url": "https://explorewitherin.com/southeast-asia-foodie-cheat-sheet/",
           "website": "https://explorewitherin.com",
           "social": "https://instagram.com/explorewitherin"
@@ -481,7 +481,7 @@
       "presenters": [
         {
           "slug": "kristin-henning",
-          "gift_title": "DIY Asia Cheat Sheet: Trip Timing and Pacing (with bonus tips on home securing and safe travels)",
+          "gift_title": "DIY Asia Cheat Sheet",
           "gift_url": "https://travelpast50.com/DIYAsia",
           "website": "https://travelpast50.com/",
           "social": "https://www.facebook.com/travelpast50"
@@ -506,7 +506,7 @@
       "presenters": [
         {
           "slug": "robyn-dirk",
-          "gift_title": "10 Travel Planning Tips & Pre-Travel Checklist - Two Empty Passports",
+          "gift_title": "Planning Tips & Pre-Travel Checklist",
           "gift_url": "https://two-empty-passports.kit.com/diy-summit",
           "website": "https://twoemptypassports.com/",
           "social": "https://www.facebook.com/twoemptypassportstravel"
@@ -613,7 +613,7 @@
       "presenters": [
         {
           "slug": "rachel-heller",
-          "gift_title": "Minimalist Packing List - Rachel's Ruminations",
+          "gift_title": "Minimalist Packing List",
           "gift_url": "https://rachelsruminations.com/subscribe-to-get-your-free-packing-list/",
           "website": "https://rachelsruminations.com",
           "social": "https://instagram.com/rachels_ruminations"
@@ -729,14 +729,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>To help us understand how to stay safe and avoid costly mistakes in East and Southeast Asia, we have partnered with Sheri Howell of Medjet - the air medical transport and security response membership for travelers.</p><p>Sheri covers 10 important cautions that travelers most need to be aware of, from injury to natural disasters. She also breaks down the relevant travel protections available, when to use each one, and the biggest things people get wrong with travel insurance.</p>",
       "presenters": [
         {
           "slug": "sheri-howell",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Learn more about Medjet",
+          "gift_url": "https://medjet.com/DIY",
           "website": "https://medjetassist.com/",
-          "social": ""
+          "social": "https://www.facebook.com/medjetassist"
         }
       ],
       "bonuses": [
