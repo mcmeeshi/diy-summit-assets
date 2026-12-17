@@ -656,7 +656,10 @@ def build_session_pages(sessions, speakers, speaker_rows, rsvp_rows, topic_rows,
             if notes:
                 link_report.append({"who": f"{p['name']} (social)", "raw": f(own, "Social Media"),
                                     "url": social, "notes": notes})
-            gift_title = str(f(own, "Freebie title") or "").strip() if own else ""
+            # Optional short version for the button; the full Freebie title is
+            # kept for the Virtual Gift Bag list.
+            gift_title = (str(f(own, "Freebie button text") or "").strip()
+                          or str(f(own, "Freebie title") or "").strip()) if own else ""
             if own and not (gift_url and gift_title) and p["role"] != "host":
                 issues["no_gift"].append(p["name"])
             presenters.append({
@@ -1318,7 +1321,7 @@ def main():
             "video_id": f"Screenpal video ID from '{VIDEO_FIELD}' in Presentation Topics. Empty = 'video coming soon'.",
             "video_ratio": "Aspect ratio from the pasted embed code, if it had one; the player defaults to 16:9.",
             "description_html": "Video Submissions Description, converted from rich text. On a compilation, the host's submission.",
-            "presenters": "One per speaker: their free gift (Freebie title + Freebie Link), Website and Social Media from their own Video Submission. No gift = a Learn more button to their website.",
+            "presenters": "One per speaker: their free gift (Freebie button text, else Freebie title, + Freebie Link), Website and Social Media from their own Video Submission. No gift = a Learn more button to their website.",
             "bonuses": "Their approved First Class Pass bonuses, matched to the speaker by email, then name, then brand.",
         },
         "sessions": sessions,
