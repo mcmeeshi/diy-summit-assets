@@ -164,6 +164,14 @@
     ".itrav-watch:hover{opacity:.88;color:#1A1A1A !important;}",
     ".itrav-watch.itrav-soon{background:#ece9e4;color:#8a8a8a !important;pointer-events:none;}",
 
+    /* Desktop (3 across): every card in a row shares the same five row
+       tracks (photo, name, talk, brand, bio), so brands and "Get to know"
+       boxes line up with the longest title in that row. Browsers without
+       subgrid keep the plain stacked cards. */
+    "@media (min-width:901px){@supports (grid-template-rows:subgrid){",
+    ".itrav-dir{row-gap:0;}",
+    ".itrav-dir-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;padding-bottom:34px;}",
+    ".itrav-dir-card>*{align-self:start;}}}",
     "@media (max-width:900px){.itrav-dir{grid-template-columns:repeat(2,1fr);}}",
     "@media (max-width:560px){.itrav-dir{grid-template-columns:1fr;gap:30px;}",
     ".itrav-dir .itrav-photo,.itrav-dir .itrav-initials{width:130px;height:130px;}",
@@ -655,13 +663,13 @@
       return '<div class="itrav-dir-card">' +
                avatar(s) +
                '<p class="itrav-dir-name">' + esc(s.name) + "</p>" +
-               (line ? '<p class="itrav-dir-session">' + line + "</p>" : "") +
-               brandHtml +
+               (line ? '<p class="itrav-dir-session">' + line + "</p>" : "<div></div>") +
+               (brandHtml || "<div></div>") +
                (s.bio
                  ? '<div class="itrav-acc"><button type="button" class="itrav-acc-btn">' +
                      esc(bioLabel.replace("{name}", s.name.split(" ")[0])) +
                    '</button><div class="itrav-acc-body">' + esc(s.bio) + "</div></div>"
-                 : "") +
+                 : "<div></div>") +
              "</div>";
     }
 
