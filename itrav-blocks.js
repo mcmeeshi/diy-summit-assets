@@ -587,6 +587,35 @@
       { roles: ["sponsor"], label: "Our Sponsors" },
       { roles: ["speaker", "expert"], label: "Your Speakers" }
     ];
+    /* Sponsor speakers follow the sponsor logo order ('⚙️ Order On Website'
+       in the Sponsors table). A speaker is matched to a sponsor by brand
+       (same slug, or brand starting with the sponsor's name, e.g.
+       "Daily Drop Pro" -> Daily Drop), else by website domain. Unmatched
+       sponsor speakers sort alphabetically after the matched ones. Hosts
+       and everyone else are unaffected (rank 0 for all, so alphabetical). */
+    var sponsorList = (data.sponsors && data.sponsors.sponsors) || [];
+    function dirSlug(t) {
+      return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase().replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-");
+    }
+    function dirDomain(u) {
+      var m = String(u || "").toLowerCase().match(/^https?:\/\/(?:www\.)?([^\/?#]+)/);
+      return m ? m[1] : "";
+    }
+    function sponsorRank(s) {
+      if (s.role !== "sponsor") return 0;
+      var b = dirSlug(s.brand), d = dirDomain(s.link), hit = null;
+      sponsorList.forEach(function (sp) {
+        if (hit) return;
+        if (b && (b === sp.slug || b.indexOf(sp.slug + "-") === 0)) hit = sp;
+      });
+      sponsorList.forEach(function (sp) {
+        if (hit) return;
+        if (d && d === dirDomain(sp.link)) hit = sp;
+      });
+      if (!hit) return 1e6;
+      return hit.order == null ? 1e5 : hit.order;
+    }
     /* One continuous grid - no headings, no dividing rules. The groups
        config still sets the ORDER (hosts, then sponsors, then the rest);
        inside each group it stays alphabetical. Anyone whose role is not
@@ -597,7 +626,11 @@
       var mine = speakers.filter(function (s) {
         return g.roles.indexOf(s.role) > -1 && !placed[s.slug];
       });
-      mine.sort(function (a, b) { return a.name.localeCompare(b.name); });
+      mine.sort(function (a, b) {
+        var oa = sponsorRank(a), ob = sponsorRank(b);
+        if (oa !== ob) return oa - ob;
+        return a.name.localeCompare(b.name);
+      });
       mine.forEach(function (s) { placed[s.slug] = true; ordered.push(s); });
     });
     var leftovers = speakers.filter(function (s) { return !placed[s.slug]; });
@@ -1138,7 +1171,7 @@
      blocks use, so a ThriveCart sales page never loads the speaker data. */
   var RENDERERS = {
     schedule: { fn: renderSchedule, files: ["speakers", "sessions", "schedule"] },
-    directory: { fn: renderDirectory, files: ["speakers", "schedule"] },
+    directory: { fn: renderDirectory, files: ["speakers", "schedule", "sponsors"] },
     day: { fn: renderDay, files: ["speakers", "sessions", "schedule"] },
     bonuses: { fn: renderBonuses, files: ["bonuses", "schedule"] },
     sponsors: { fn: renderSponsors, files: ["sponsors"] },
