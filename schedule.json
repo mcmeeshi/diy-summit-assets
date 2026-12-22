@@ -33,12 +33,11 @@
       "cta_after_speakers": true,
       "live_call": {
         "heading": "Live Kick Off Call on Zoom",
-        "topic": "Tips for Your First Asia Trip in 2027",
-        "time": "",
+        "topic": "Tips for Your First Asia Trip",
+        "time": "8pm Eastern (10am Tokyo +1 day)",
         "note": "Register for Summit to get the Zoom link",
         "cta_after": true,
-        "_note": "Panelists for all three days now come from the Live call / Live panel sessions in Airtable.",
-        "_placeholder": "Topic is a placeholder - confirm before launch"
+        "_note": "Panelists for all three days now come from the Live call / Live panel sessions in Airtable."
       }
     },
     {
@@ -49,7 +48,7 @@
       "live_call": {
         "heading": "Live Session With Expert Panelists",
         "topic": "Planning Your First Asia Trip in 2027",
-        "time": "",
+        "time": "8pm Eastern (10am Tokyo +1 day)",
         "note": "Register for Summit to get the Zoom link",
         "cta_after": true,
         "_placeholder": "Topic is a placeholder - confirm before launch"
@@ -63,7 +62,7 @@
       "live_call": {
         "heading": "Live Session With Expert Panelists",
         "topic": "Best Tools and Tricks for Asia Travel",
-        "time": "",
+        "time": "8pm Eastern (10am Tokyo +1 day)",
         "note": "Register for Summit to get the Zoom link",
         "cta_after": false,
         "_placeholder": "Topic is a placeholder - confirm before launch"
