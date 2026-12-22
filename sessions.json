@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -92,8 +92,8 @@
           "slug": "harry-vu",
           "gift_title": "",
           "gift_url": "",
-          "website": "https://instagram.com/angieeadventures",
-          "social": ""
+          "website": "https://angieeadventures.com/",
+          "social": "https://instagram.com/angieeadventures"
         },
         {
           "slug": "vicki",
@@ -332,17 +332,24 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Discover how to get more out of your travels — not by seeing more, but by experiencing more deeply. Explore five practical approaches to becoming a more intentional, curious, and present traveler. Learn how to sharpen your observations, create space for discovery, ground yourself in unfamiliar surroundings, and use journaling to capture experiences and uncover their deeper meaning. Leave with practical tools to enrich your adventures, preserve meaningful memories, and bring the discoveries you make along the way into your everyday life.</p>",
       "presenters": [
         {
           "slug": "timathea-workman",
-          "gift_title": "",
-          "gift_url": "",
-          "website": "https://timathea.com/field-notes",
-          "social": ""
+          "gift_title": "Travel Journal Prompts",
+          "gift_url": "https://payhip.com/b/fh95k",
+          "website": "https://timathea.com",
+          "social": "https://instagram = timathea"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Explore the Art of Travel Writing (Two Part Workshop) Feb 6 & 20",
+          "image": "deep travel journaling - timathea.jpg",
+          "brand": "Timathea",
+          "description_html": "<p>Want to get more out of your travels and find the stories worth telling? Join Timathea, an award-winning travel writer who’s explored 61 countries and 49 U.S. states, for a two-day workshop on traveling like a writer.</p><ul><li>Discover what journals, literary essays, destination features, memoirs, blogs, and guidebooks each offer.</li><li>Explore where travel and personal journaling overlap and how they differ.</li><li>Practice using your senses and capturing fleeting details through guided writing exercises.</li><li>Leave with techniques to experience a place more deeply, share your adventures, and write your way back to a moment long after you’ve left it.</li></ul>"
+        }
+      ]
     },
     {
       "id": "recPQ8ZVQ0Wqw7k6M",
@@ -435,7 +442,7 @@
           "title": "Daily Drop Pro",
           "image": "DIYTrip.png",
           "brand": "Daily Drop",
-          "description_html": "<p><em>Never overpay for travel again!</em> Daily Drop Pro finds the best cash and points deals for your exact travel goals...</p><p>With Daily Drop Pro, you get:</p><ul><li>Custom flight &amp; hotel deal alerts (cash and points)</li><li>Unlimited award searches across over 140+ airline and hotel programs</li><li>Community support so you are never stuck on planning your next trip!</li></ul><p>No more guessing. No more missed deals.</p><p>Take $50 off your first year.</p><p>Offer ends February 1, 2027.</p><p>Start saving on your next trip today!</p>"
+          "description_html": "<p><em>Never overpay for travel again!</em> Daily Drop Pro finds the best cash and points deals for your exact travel goals...</p><p>With Daily Drop Pro, you get:</p><ul><li>Custom flight &amp; hotel deal alerts (cash and points)</li><li>Unlimited award searches across 140+ airline and hotel programs</li><li>Community support so you are never stuck on planning your next trip!</li></ul><p>No more guessing. No more missed deals.</p><p>Take $50 off your first year.</p><p>Start saving on your next trip today!</p>"
         }
       ]
     },
@@ -552,14 +559,14 @@
       ],
       "video_id": "",
       "video_ratio": null,
-      "description_html": "",
+      "description_html": "<p>Have you ever wondered what it would be like to train travel in Asia? If so, this session is for you! Sojourner White, known as the Train Travel Queen, will share her expertise and insight into train traveling around Japan, Uzbekistan, India, and Vietnam. She breaks down different types of trains, when to splurge or save on a train ride, and other key planning and packing tips for your future train travel adventures!</p>",
       "presenters": [
         {
           "slug": "sojourner-white",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Train travel resources",
+          "gift_url": "https://canva.link/traintravelasia",
           "website": "https://sojournies.com/",
-          "social": ""
+          "social": "https://instagram.com/thesojournies"
         }
       ],
       "bonuses": []
@@ -592,7 +599,7 @@
           "title": "The 5-Day Travel Research Challenge",
           "image": "Asia Travel AI Challenge.png",
           "brand": "Retirement Bestie",
-          "description_html": "<p>Plan smarter, verify better, and travel with confidence! Join Retirement Bestie's FREE 5-Day AI Travel Research Challenge and discover how to use AI as your personal travel research assistant. You'll learn to shape a trip around your preferences, explore destinations and cultures, compare travel options, verify important information using trusted sources, and organize your research into a practical travel plan. Includes five self-paced video lessons, easy-to-use prompts, and an optional downloadable workbook. No AI experience required. You make the decisions. AI helps with the research!</p>"
+          "description_html": "<p>Plan smarter, verify better, and travel with confidence! Join Retirement Bestie's 5-Day AI Travel Research Challenge and discover how to use AI as your personal travel research assistant. You'll learn to shape a trip around your preferences, explore destinations and cultures, compare travel options, verify important information using trusted sources, and organize your research into a practical travel plan. Includes five self-paced video lessons, easy-to-use prompts, and an optional downloadable workbook. No AI experience required. You make the decisions. AI helps with the research!</p>"
         }
       ]
     },
@@ -624,7 +631,7 @@
           "title": "A Beginner's Guide to Independent Travel",
           "image": "Rachels-Ruminations-A-Beginners-Guide-to-Independent-Travel.jpg",
           "brand": "Rachel's Ruminations",
-          "description_html": "<p>In her 100+-page e-book, <em>A Beginner's Guide to Independent Travel,</em> Rachel Heller's practical advice takes the newbie independent traveler through all the steps: choosing a destination, booking flights, planning the trip, getting all the required documentation in order, packing, getting around, and much more. She finishes with a few more specialized chapters addressing solo travel and sustainability.</p>"
+          "description_html": "<p>In her 100+ page e-book, <em>A Beginner's Guide to Independent Travel,</em> Rachel Heller's practical advice takes the newbie independent traveler through all the steps: choosing a destination, booking flights, planning the trip, getting all the required documentation in order, packing, getting around, and much more. She finishes with a few more specialized chapters addressing solo travel and sustainability.</p>"
         }
       ]
     },
@@ -741,10 +748,10 @@
       ],
       "bonuses": [
         {
-          "title": "10% off Annual MEDJET Memberships for DIY Trip Summit Attendees",
+          "title": "10% off Annual MEDJET Memberships",
           "image": "Medjet DIY Summit Flyer 2000x2000.png",
           "brand": "Medjet",
-          "description_html": "<p>Save 10% on most annual MEDJET MEMBERSHIPS.</p><ul><li>Get to hospital AT HOME, not just the “nearest adequate” one most travel insurance and fancy credit card medevac benefits are limited to;</li><li>Add 24/7 security &amp; crisis response benefits, including security evacuation if necessary, by choosing MedjetHorizon.</li></ul><p>A single air medical transport from Asia can cost over $300,000. Security and natural disasters in the region are always a concern. Protect yourself! Enroll in Medjet before you go.</p><p>Offer ends 3/1/2027. Offer not available on Short Term, Diamond and some specialty memberships.</p>"
+          "description_html": "<p>Save 10% on most annual MEDJET MEMBERSHIPS.</p><ul><li>Get to hospital AT HOME, not just the “nearest adequate” one most travel insurance and fancy credit card medevac benefits are limited to;</li><li>Add 24/7 security &amp; crisis response benefits, including security evacuation if necessary, by choosing MedjetHorizon.</li></ul><p>A single air medical transport from Asia can cost over $300,000. Security and natural disasters in the region are always a concern. Protect yourself! Enroll in Medjet before you go.</p>"
         }
       ]
     },
@@ -883,7 +890,7 @@
           "title": "50% off",
           "image": "2.jpg",
           "brand": "Travelynne",
-          "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p><p>Don't miss out - book before February 2, 2027, to access this limited-time price.</p>"
+          "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p>"
         }
       ]
     },
