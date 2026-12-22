@@ -1111,27 +1111,41 @@
        own wrapper grows with the block but the box and section above it are
        sized by the section's grid and don't. Once a section grows, every
        ancestor above it contains the block, so nothing higher is touched.
-       min-height never shrinks a box below its own height, and the previous
-       fit's values are cleared first so Show less can shrink. */
+
+       Phones fire resize whenever the browser toolbar slides in or out while
+       scrolling, and Thrivepages rewrites its inline min-heights each time.
+       So the heights live in a stylesheet rule (!important beats an inline
+       value that isn't), and a grown ancestor is re-measured in place, never
+       cleared first: even a momentary collapse shortens the page and makes
+       the browser jump the visitor's scroll position. */
     function growToContain(node, bottom) {
-      var win = node.ownerDocument.defaultView;
-      var grown = node._itravGrown || (node._itravGrown = []);
-      grown.forEach(function (p) { p.style.removeProperty("min-height"); });
-      grown.length = 0;
+      var doc = node.ownerDocument, win = doc.defaultView;
+      var sheet = node._itravSheet;
+      if (!sheet) {
+        sheet = node._itravSheet = doc.createElement("style");
+        doc.head.appendChild(sheet);
+      }
+      var heights = node._itravHeights || (node._itravHeights = {});
       var p = node.parentElement;
       for (var i = 0; p && i < 12 && p.tagName !== "BODY" && p.tagName !== "HTML"; i++, p = p.parentElement) {
         var pos = win.getComputedStyle(p).position;
         if (pos === "absolute" || pos === "fixed") continue;
         var r = p.getBoundingClientRect();
-        if (r.bottom >= bottom - 1) continue;
+        var isGrown = p.getAttribute("data-itrav-grow") === String(i) && heights[i];
+        if (!isGrown && r.bottom >= bottom - 1) continue;
         /* Thrivepages shrinks the page on phones with CSS zoom, so on-screen
            sizes are smaller than the CSS pixels min-height is set in.
            Divide by the zoom (on-screen height / CSS height) or the section
            only grows about half as much as it needs to. */
         var z = p.offsetHeight ? r.height / p.offsetHeight : 1;
         if (!(z > 0) || !isFinite(z)) z = 1;
-        p.style.setProperty("min-height", Math.ceil((bottom - r.top) / z + 40) + "px", "important");
-        grown.push(p);
+        var want = Math.ceil((bottom - r.top) / z + 40);
+        if (isGrown && Math.abs(want - heights[i]) < 3) continue;
+        heights[i] = want;
+        p.setAttribute("data-itrav-grow", String(i));
+        sheet.textContent = Object.keys(heights).map(function (k) {
+          return '[data-itrav-grow="' + k + '"]{min-height:' + heights[k] + "px !important}";
+        }).join("");
       }
     }
 
