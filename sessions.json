@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -39,7 +39,14 @@
           "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Hoi An Vietnam Travel Guide",
+          "image": "hoi-an.png",
+          "brand": "Intentional Travelers",
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+        }
+      ]
     },
     {
       "id": "recloy12U2NUqfq7T",
@@ -63,8 +70,8 @@
         "linawati-ismail",
         "dave-and-abby"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOl3q5naNvj",
+      "video_ratio": 1.777778,
       "description_html": "",
       "presenters": [
         {
@@ -154,6 +161,12 @@
       ],
       "bonuses": [
         {
+          "title": "Hoi An Vietnam Travel Guide",
+          "image": "hoi-an.png",
+          "brand": "Intentional Travelers",
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+        },
+        {
           "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
           "image": "theoccasionaltraveller-discountedhourlyrateSG.jpg",
           "brand": "The Occasional Traveller",
@@ -163,7 +176,7 @@
           "title": "First-Time China Itinerary & Travel Guide",
           "image": "Vickipedia China_First-Time China Itinerary & Travel Guide.jpg",
           "brand": "Vickipedia China",
-          "description_html": "<p>Planning your first trip to China? 🇨🇳 I’d love to help make it a little easier! This guide is filled with ready-to-use 7, 10 &amp; 14-day itineraries, local tips, and practical advice on transportation, payments, apps, food, and everyday life in China. Think of it as a little help from a local friend, so you can spend less time worrying about the details and more time enjoying all the lovely moments along the way. ❤️</p>"
+          "description_html": "<p>Planning your first trip to China? 🇨🇳 Vicki would love to help make it a little easier! This guide is filled with ready-to-use <strong>7, 10 &amp; 14-day itineraries, local tips, and practical advice </strong>on transportation, payments, apps, food, and everyday life in China.</p><p>Think of it as a little help from a local friend, so you can spend less time worrying about the details and more time enjoying all the lovely moments along the way. ❤️</p>"
         },
         {
           "title": "Japan Planner Bundle",
@@ -201,7 +214,7 @@
           "title": "Asia Trip Planning Pack (2027 edition)",
           "image": "Global-Travel-Planning-Asia-Trip-Planning-Pack.jpg",
           "brand": "Global Travel Planning",
-          "description_html": "<p>Our guide to planning an independent trip through Asia, built on our own travels.</p><ul><li>A multi-country planner: routes that flow, when to go, getting between countries, entry rules and what to book ahead</li><li>Nine pages on each of 12 destinations, Japan to the Philippines, with our route, where we stayed and a shorter version</li><li>A nine-page guide to what Asia costs</li></ul>"
+          "description_html": "<p>Our guide to planning an independent trip through Asia, built on our own travels.</p><ul><li>A multi-country planner: routes that flow, when to go, getting between countries, entry rules and what to book ahead</li><li>Nine pages on each of 12 destinations (Japan, South Korea, Hong Kong,  Vietnam, Cambodia, Thailand, Malaysia, Singapore, Bali, Sri Lanka, India, the Philippines), with our route, where we stayed and a shorter version</li><li>A nine-page guide to what Asia costs</li></ul>"
         }
       ]
     },
@@ -599,7 +612,7 @@
           "title": "The 5-Day Travel Research Challenge",
           "image": "Asia Travel AI Challenge.png",
           "brand": "Retirement Bestie",
-          "description_html": "<p>Plan smarter, verify better, and travel with confidence! Join Retirement Bestie's 5-Day AI Travel Research Challenge and discover how to use AI as your personal travel research assistant. You'll learn to shape a trip around your preferences, explore destinations and cultures, compare travel options, verify important information using trusted sources, and organize your research into a practical travel plan. Includes five self-paced video lessons, easy-to-use prompts, and an optional downloadable workbook. No AI experience required. You make the decisions. AI helps with the research!</p>"
+          "description_html": "<p>Plan smarter, verify better, and travel with confidence! Join Retirement Bestie's 5-Day AI Travel Research Challenge and discover <strong>how to use AI as your personal travel research assistant</strong>.</p><p>You'll learn to shape a trip around your preferences, explore destinations and cultures, compare travel options, verify important information using trusted sources, and organize your research into a practical travel plan. Includes five self-paced video lessons, easy-to-use prompts, and an optional downloadable workbook.</p><p>No AI experience required. You make the decisions. AI helps with the research!</p>"
         }
       ]
     },
@@ -696,7 +709,14 @@
           "social": "https://www.facebook.com/IntentionalTravelers"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Hoi An Vietnam Travel Guide",
+          "image": "hoi-an.png",
+          "brand": "Intentional Travelers",
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+        }
+      ]
     },
     {
       "id": "rec0vFHb0DlLYFYsF",
@@ -922,7 +942,7 @@
           "title": "One Year Premium Membership",
           "image": "1yr member logo.jpg",
           "brand": "Geeks on Tour",
-          "description_html": "<p>If you’re a traveler and you want to make better use of your technology, you’re gonna love our library of Guides, Podcasts, Articles, and Tutorial Videos. As a premium member you get access to all of the content on the website, plus you receive at least 2 special tech tips each month and are invited to private Zoom meetings.</p>"
+          "description_html": "<p>If you’re a traveler and you want to make better use of your technology, you’re gonna love our library of Guides, Podcasts, Articles, and Tutorial Videos.</p><p>As a premium member you get access to all of the content on the website, plus you receive at least 2 special tech tips each month and are invited to private Zoom meetings.</p>"
         }
       ]
     },
