@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -30,6 +30,16 @@
       "rank": 10,
       "description_html": "<p>Our guide to planning an independent trip through Asia, built on our own travels.</p><ul><li>A multi-country planner: routes that flow, when to go, getting between countries, entry rules and what to book ahead</li><li>Nine pages on each of 12 destinations (Japan, South Korea, Hong Kong,  Vietnam, Cambodia, Thailand, Malaysia, Singapore, Bali, Sri Lanka, India, the Philippines), with our route, where we stayed and a shorter version</li><li>A nine-page guide to what Asia costs</li></ul>",
       "airtable_id": "recbvEh37PpxGBZsm"
+    },
+    {
+      "title": "Travel Fluent",
+      "image": "LindsayDoesLanguages-TravelFluent.png",
+      "brand": "Lindsay Does Languages",
+      "category": "Travel resource",
+      "sponsor": false,
+      "rank": 10,
+      "description_html": "<p>Travel Fluent will show you how to easily and quickly learn enough for your upcoming trip.</p><p>No need to follow textbooks and feel like it's not relevant for you. No need to rely on Google Translate and feel like a total outsider.</p><p>You'll learn...</p><ul><li>Exactly which words to bother learning for travel</li><li>The non-language advice that will make your trip so much more enjoyable</li><li>How to peacefully decide what to do when you get home - to keep learning or not to keep learning</li></ul>",
+      "airtable_id": "recNiMvHAmvwJJwTL"
     },
     {
       "title": "Daily Drop Pro",
@@ -128,7 +138,7 @@
       "category": "Destination",
       "sponsor": false,
       "rank": 50,
-      "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>",
+      "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong></p><p>✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>",
       "airtable_id": "recAf5iIsBqwv2lde"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -18,7 +18,7 @@
   "sessions": [
     {
       "id": "recGrCFTTfSXWWKe3",
-      "title": "How much should you DIY in Asia?",
+      "title": "How Much Should You DIY in Asia?",
       "day": 1,
       "kind": "single",
       "sort_rank": 0,
@@ -27,8 +27,8 @@
       "speakers": [
         "michelle-chang"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOl030naPwo",
+      "video_ratio": 1.777778,
       "description_html": "<p>If you have been dreaming about traveling to a new country in Asia but a part of you is not sure whether you could do it on your own, this session is for you.</p><p>Your summit host, Michelle, walks through what's easy to DIY in Asia and where it gets difficult, the types of support available, and how to find the right combination of independent travel and guidance to suit your own preferences and needs.</p><p>DIY travel in Asia might be more doable than you think - because Do It Yourself does not mean going at it alone.</p>",
       "presenters": [
         {
@@ -44,7 +44,7 @@
           "title": "Hoi An Vietnam Travel Guide",
           "image": "hoi-an.png",
           "brand": "Intentional Travelers",
-          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong></p><p>✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
         }
       ]
     },
@@ -164,7 +164,7 @@
           "title": "Hoi An Vietnam Travel Guide",
           "image": "hoi-an.png",
           "brand": "Intentional Travelers",
-          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong></p><p>✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
         },
         {
           "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
@@ -343,8 +343,8 @@
       "speakers": [
         "timathea-workman"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOlu3mnzchY",
+      "video_ratio": 1.777778,
       "description_html": "<p>Discover how to get more out of your travels — not by seeing more, but by experiencing more deeply. Explore five practical approaches to becoming a more intentional, curious, and present traveler. Learn how to sharpen your observations, create space for discovery, ground yourself in unfamiliar surroundings, and use journaling to capture experiences and uncover their deeper meaning. Leave with practical tools to enrich your adventures, preserve meaningful memories, and bring the discoveries you make along the way into your everyday life.</p>",
       "presenters": [
         {
@@ -495,8 +495,8 @@
       "speakers": [
         "kristin-henning"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOl0r7naPUV",
+      "video_ratio": 1.777778,
       "description_html": "<p>Answering the most common questions for first time DIY travelers to SE Asia, Kris from Travel Past 50 covers how long a trip to plan, when to go, and how long to stay in each place.</p><p>Learn the three factors that will help set your travel dates and key guidelines for pacing trips. You can also access trusted tips and resources to make your well-planned trip most rewarding and enjoyable.</p>",
       "presenters": [
         {
@@ -570,8 +570,8 @@
       "speakers": [
         "sojourner-white"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOl03nnaPUm",
+      "video_ratio": 1.777778,
       "description_html": "<p>Have you ever wondered what it would be like to train travel in Asia? If so, this session is for you! Sojourner White, known as the Train Travel Queen, will share her expertise and insight into train traveling around Japan, Uzbekistan, India, and Vietnam. She breaks down different types of trains, when to splurge or save on a train ride, and other key planning and packing tips for your future train travel adventures!</p>",
       "presenters": [
         {
@@ -595,8 +595,8 @@
       "speakers": [
         "jo-anne-dragoun"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOlh0mnaoJb",
+      "video_ratio": 1.777778,
       "description_html": "<p>Travel planning can get overwhelming fast, especially when AI gives you answers that sound more certain than they are. In this session, you'll learn when you can use an AI answer to move forward, and when do you need to verify it before you act?</p><p>This session teaches a simple Green, Yellow, and Red framework for using AI with more confidence when you travel.</p><p>You’ll leave with a verification checklist and access to a tracking log to record what you’ve confirmed, where you checked, and what’s still open.</p>",
       "presenters": [
         {
@@ -654,21 +654,21 @@
       "day": 2,
       "kind": "single",
       "sort_rank": 2,
-      "display_order": 100,
+      "display_order": 110,
       "page_url": "https://diytripsummit.com/dannelle-day-2",
       "speakers": [
         "dannelle-gay"
       ],
-      "video_id": "",
-      "video_ratio": null,
-      "description_html": "",
+      "video_id": "cOlu3Jnzchu",
+      "video_ratio": 1.777778,
+      "description_html": "<p><strong>Splurge or Save: Budgeting Tips for Your Asia Trip</strong></p><p>Discover how to create an unforgettable Asian adventure without breaking the bank. This session helps travelers identify their personal travel priorities, understand budget expectations across Asian destinations, and make intentional spending decisions that maximize both experiences and value.</p><p>Participants will learn how to:</p><ul><li>Identify personal travel themes to guide spending decisions.</li><li>Compare budget, midrange, and affordable luxury travel styles.</li><li>Determine where to splurge and where to save.</li><li>Discover affordable, authentic experiences through local tours and platforms like Airbnb Experiences.</li><li>Use practical budgeting tools and money-saving strategies to stretch travel dollars without sacrificing meaningful experiences.</li></ul>",
       "presenters": [
         {
           "slug": "dannelle-gay",
-          "gift_title": "",
-          "gift_url": "",
+          "gift_title": "Budgeting Tip Worksheets",
+          "gift_url": "https://www.travelingcheesehead.com/splurge-or-save-budgeting-tips-for-your-asia-trip-worksheets/",
           "website": "https://travelingcheesehead.com",
-          "social": ""
+          "social": "https://insttagram.com/thetravelingcheesehead"
         }
       ],
       "bonuses": []
@@ -714,7 +714,7 @@
           "title": "Hoi An Vietnam Travel Guide",
           "image": "hoi-an.png",
           "brand": "Intentional Travelers",
-          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong> ✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
+          "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong></p><p>✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
         }
       ]
     },
@@ -880,7 +880,14 @@
           "social": "https://www.youtube.com/@LindsayDowLanguages"
         }
       ],
-      "bonuses": []
+      "bonuses": [
+        {
+          "title": "Travel Fluent",
+          "image": "LindsayDoesLanguages-TravelFluent.png",
+          "brand": "Lindsay Does Languages",
+          "description_html": "<p>Travel Fluent will show you how to easily and quickly learn enough for your upcoming trip.</p><p>No need to follow textbooks and feel like it's not relevant for you. No need to rely on Google Translate and feel like a total outsider.</p><p>You'll learn...</p><ul><li>Exactly which words to bother learning for travel</li><li>The non-language advice that will make your trip so much more enjoyable</li><li>How to peacefully decide what to do when you get home - to keep learning or not to keep learning</li></ul>"
+        }
+      ]
     },
     {
       "id": "recVSNsCzkphswptH",
@@ -893,8 +900,8 @@
       "speakers": [
         "lynne"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOl0rCnaPu2",
+      "video_ratio": 1.777778,
       "description_html": "<p>What if travelling more responsibly could also lead to more extraordinary adventures?</p><p>From unexpected invitations to encounters with wildlife in its natural habitat, Lynne shares how a more thoughtful approach to travel can open doors to experiences no guidebook could prepared you for.</p><p>Drawing on years of living and travelling throughout Asia, she shares how to:</p><ul><li>Think beyond the tourist experience and make genuine connections.</li><li>Discover fascinating community-led experiences.</li><li>Make travel choices that benefit local people and wildlife.</li><li>Navigate cultural differences, tipping and bargaining with confidence.</li></ul><p>Travel more meaningfully, without compromising on your holiday.</p>",
       "presenters": [
         {

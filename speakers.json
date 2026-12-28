@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "cycle": "2027",
   "region": "Asia",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
@@ -475,7 +475,7 @@
       "has_headshot": true,
       "airtable_id": "recs6qFPPvjw2cINp",
       "talk_titles": [
-        "How much should you DIY in Asia?",
+        "How Much Should You DIY in Asia?",
         "Gem Destinations in Asia for First Time Visitors",
         "Must Have Smartphone Apps & Best Practices In Asia"
       ]
