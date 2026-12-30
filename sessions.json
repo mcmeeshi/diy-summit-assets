@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -167,7 +167,7 @@
           "description_html": "<p>Jedd and Michelle have spent over 330 days in Hoi An Vietnam, and now you can skip ahead to the *best* of this UNESCO Heritage destination with tried-and-tested recommendations.</p><p><strong>54-page Travel Guide PDF includes:</strong></p><p>✔️ Best things to do in Hoi An, plus day trips</p><p>✔️ 3 day suggested itinerary</p><p>✔️ Best areas and types of accommodations</p><p>✔️ Regional foods to try</p><p>✔️ How to get around</p><p><strong>Curated digital Maps include:</strong></p><p>✔️ 30+ recommended restaurants and cafes</p><p>✔️ Top attractions to visit</p><p>✔️ Self-guided walking and cycling routes</p>"
         },
         {
-          "title": "Discounted Hourly Rate for Private Small Group Tours in Singapore",
+          "title": "Discounted Private Tours in Singapore",
           "image": "theoccasionaltraveller-discountedhourlyrateSG.jpg",
           "brand": "The Occasional Traveller",
           "description_html": "<p>Discounted hourly rate when booking private small group tours in Singapore with The Occasional Traveller. S$50/hour instead of S$60/hour - save S$40 or more off the usual price on a half-day exploration of Singapore beyond the tourist trail.</p>"
@@ -452,7 +452,7 @@
       ],
       "bonuses": [
         {
-          "title": "Daily Drop Pro",
+          "title": "$50 off Daily Drop Pro",
           "image": "DIYTrip.png",
           "brand": "Daily Drop",
           "description_html": "<p><em>Never overpay for travel again!</em> Daily Drop Pro finds the best cash and points deals for your exact travel goals...</p><p>With Daily Drop Pro, you get:</p><ul><li>Custom flight &amp; hotel deal alerts (cash and points)</li><li>Unlimited award searches across 140+ airline and hotel programs</li><li>Community support so you are never stuck on planning your next trip!</li></ul><p>No more guessing. No more missed deals.</p><p>Take $50 off your first year.</p><p>Start saving on your next trip today!</p>"
@@ -609,7 +609,7 @@
       ],
       "bonuses": [
         {
-          "title": "The 5-Day Travel Research Challenge",
+          "title": "The 5-Day A.I. Travel Research Challenge",
           "image": "Asia Travel AI Challenge.png",
           "brand": "Retirement Bestie",
           "description_html": "<p>Plan smarter, verify better, and travel with confidence! Join Retirement Bestie's 5-Day AI Travel Research Challenge and discover <strong>how to use AI as your personal travel research assistant</strong>.</p><p>You'll learn to shape a trip around your preferences, explore destinations and cultures, compare travel options, verify important information using trusted sources, and organize your research into a practical travel plan. Includes five self-paced video lessons, easy-to-use prompts, and an optional downloadable workbook.</p><p>No AI experience required. You make the decisions. AI helps with the research!</p>"
@@ -754,8 +754,8 @@
       "speakers": [
         "sheri-howell"
       ],
-      "video_id": "",
-      "video_ratio": null,
+      "video_id": "cOlu09nzcQb",
+      "video_ratio": 1.777778,
       "description_html": "<p>To help us understand how to stay safe and avoid costly mistakes in East and Southeast Asia, we have partnered with Sheri Howell of Medjet - the air medical transport and security response membership for travelers.</p><p>Sheri covers 10 important cautions that travelers most need to be aware of, from injury to natural disasters. She also breaks down the relevant travel protections available, when to use each one, and the biggest things people get wrong with travel insurance.</p>",
       "presenters": [
         {
@@ -914,7 +914,7 @@
       ],
       "bonuses": [
         {
-          "title": "50% off",
+          "title": "50% off personal travel planning",
           "image": "2.jpg",
           "brand": "Travelynne",
           "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p>"
