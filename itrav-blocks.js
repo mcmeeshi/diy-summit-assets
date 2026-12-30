@@ -1092,7 +1092,11 @@
        preview, served from another domain) can't be resized from in here,
        but nothing needs it to be: the page inside it can still grow its own
        sections, the same as on the live page. */
-    if (mode === "foreign-frame" && document.documentElement.scrollHeight > el.offsetHeight + 600) mode = "page";
+    var inEditor = false;
+    if (mode === "foreign-frame" && document.documentElement.scrollHeight > el.offsetHeight + 600) {
+      mode = "page";
+      inEditor = true;
+    }
     if (mode === "foreign-frame") {
       console.warn("itrav-blocks: inside a frame this page cannot resize; set the box height by hand");
       return;
@@ -1167,7 +1171,22 @@
       growToContain(frame, frame.getBoundingClientRect().bottom);
     }
 
+    /* The Thrivepages editor sets its phone preview's height once, before the
+       bonuses load. Growing the section there pushes the checkout and order
+       bump past the end of the preview, where they can't be edited. So in the
+       editor's phone view only, leave the section at the editor's own height
+       (the bonuses overlap the next section there). Published pages are never
+       inside another site's frame, so this never applies to visitors. */
+    function editorPhoneView() {
+      return inEditor && window.innerWidth <= 767;
+    }
+
     function fitPage() {
+      if (editorPhoneView()) {
+        if (el._itravSheet) el._itravSheet.textContent = "";
+        el._itravHeights = {};
+        return;
+      }
       var p = el.parentElement;
       for (var i = 0; p && i < 10 && p.tagName !== "BODY" && p.tagName !== "HTML"; i++, p = p.parentElement) {
         if (p.scrollHeight > p.clientHeight + 2) unclip(p);
