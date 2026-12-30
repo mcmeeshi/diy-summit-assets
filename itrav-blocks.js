@@ -1169,6 +1169,27 @@
         }
       }
       growToContain(frame, frame.getBoundingClientRect().bottom);
+      fitEditorCanvas();
+    }
+
+    /* Thrivepages editor only: the page being edited sits in a canvas whose
+       height the editor sets before the bonuses load, inside a wrapper that
+       clips. Once the section grows, the end of the page (checkout, order
+       bump) is cut off and can't be edited. Keep the canvas at least as tall
+       as the page in it. Published pages have no .page-zoom-wrapper. */
+    var canvasWatched = false;
+    function fitEditorCanvas() {
+      var wrap = frame.closest && frame.closest(".page-zoom-wrapper");
+      var page = wrap && wrap.querySelector(".page-zoom-content");
+      if (!page) return;
+      var want = Math.ceil(page.getBoundingClientRect().height);
+      if (want > 0 && Math.abs((parseFloat(wrap.style.minHeight) || 0) - want) >= 2) {
+        wrap.style.setProperty("min-height", want + "px", "important");
+      }
+      if (!canvasWatched && window.ResizeObserver) {
+        canvasWatched = true;
+        new ResizeObserver(fitEditorCanvas).observe(page);
+      }
     }
 
     /* The Thrivepages editor sets its phone preview's height once, before the
