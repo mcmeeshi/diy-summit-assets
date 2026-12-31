@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cycle": "2027",
   "region": "Asia",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
@@ -415,8 +415,8 @@
       ]
     },
     {
-      "slug": "lynne",
-      "name": "Lynne",
+      "slug": "lynne-lessard",
+      "name": "Lynne Lessard",
       "brand": "Travelynne",
       "role": "speaker",
       "country": "",

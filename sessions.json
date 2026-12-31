@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -898,14 +898,14 @@
       "display_order": 80,
       "page_url": "https://diytripsummit.com/lynne-day-3",
       "speakers": [
-        "lynne"
+        "lynne-lessard"
       ],
       "video_id": "cOl0rCnaPu2",
       "video_ratio": 1.777778,
       "description_html": "<p>What if travelling more responsibly could also lead to more extraordinary adventures?</p><p>From unexpected invitations to encounters with wildlife in its natural habitat, Lynne shares how a more thoughtful approach to travel can open doors to experiences no guidebook could prepared you for.</p><p>Drawing on years of living and travelling throughout Asia, she shares how to:</p><ul><li>Think beyond the tourist experience and make genuine connections.</li><li>Discover fascinating community-led experiences.</li><li>Make travel choices that benefit local people and wildlife.</li><li>Navigate cultural differences, tipping and bargaining with confidence.</li></ul><p>Travel more meaningfully, without compromising on your holiday.</p>",
       "presenters": [
         {
-          "slug": "lynne",
+          "slug": "lynne-lessard",
           "gift_title": "Travelynne Insider Discounts on Trips & Planning Services",
           "gift_url": "https://www.travelynne.ca/newsletter",
           "website": "https://www.travelynne.ca/",

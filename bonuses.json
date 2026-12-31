@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cycle": "2027",
   "_generated_by": "Generated from Airtable by .github/workflows/publish-page-data.yml - do not hand edit, it will be overwritten",
   "_field_notes": {
@@ -152,6 +152,16 @@
       "airtable_id": "rechB9tso7s9HsOE2"
     },
     {
+      "title": "50% off personal travel planning",
+      "image": "2.jpg",
+      "brand": "Travelynne",
+      "category": "Discount",
+      "sponsor": false,
+      "rank": 60,
+      "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p>",
+      "airtable_id": "receoSaleHGgzaphy"
+    },
+    {
       "title": "A Beginner's Guide to Independent Travel",
       "image": "Rachels-Ruminations-A-Beginners-Guide-to-Independent-Travel.jpg",
       "brand": "Rachel's Ruminations",
@@ -168,18 +178,8 @@
       "category": "Discount",
       "sponsor": false,
       "rank": 70,
-      "description_html": "<p><strong>Plan the trip. Track the spending. Live the adventure.</strong></p><p>Created by full-time travelers Judy and Kevin of Finding Gina Marie, <strong>Voyage Vault</strong> brings your travel essentials together in one powerful app.</p><ul><li>Organize itineraries, reservations and travel documents.</li><li>Scan booking confirmations and receipts.</li><li>Budget and track spending across multiple currencies.</li><li>Map your travels and share plans with your travel partner.</li></ul><p>Available on iPhone, iPad and Mac.</p><p>Explore <strong>Connections by Voyage Vault,</strong> our free web app for Android, Apple and Windows users to share trips and meet fellow travelers.</p><p><strong>Enjoy one month free plus 10% off an annual Voyage Vault subscription!</strong></p>",
+      "description_html": "<p><strong>Plan the trip. Track the spending. Live the adventure.</strong></p><p>Created by full-time travelers Judy and Kevin of Finding Gina Marie, <strong>Voyage Vault</strong> brings your travel essentials together in one powerful app.</p><ul><li>Organize itineraries, reservations and travel documents.</li><li>Scan booking confirmations and receipts.</li><li>Budget and track spending across multiple currencies.</li><li>Map your travels and share plans with your travel partner.</li></ul><p>Available on iPhone, iPad and Mac.</p><p>Explore <strong>Connections by Voyage Vault,</strong> our free web app for Android, Apple and Windows users to share trips and meet fellow travelers.</p><p><strong>Enjoy two weeks free plus 15% off an annual Voyage Vault subscription!</strong></p>",
       "airtable_id": "recfCQJ3DALHjhKsl"
-    },
-    {
-      "title": "50% off personal travel planning",
-      "image": "2.jpg",
-      "brand": "Travelynne",
-      "category": "Discount",
-      "sponsor": false,
-      "rank": 80,
-      "description_html": "<p>Imagine an extraordinary adventure in Asia, without the endless hours of research or the stress of figuring it all out.</p><p>With firsthand destination knowledge and trusted local connections, Travelynne helps curious travellers discover experiences they might never have found on their own. Think intimate cultural encounters, remarkable wildlife experiences, charming locally owned stays and adventures worth talking about for years.</p><p>First Class Pass holders receive an exclusive 50% discount on either Personal Travel Planning or VIP Travel Concierge services, valid for up to two adult travellers and trips of up to two weeks, all expertly planned around your interests, budget and values.</p>",
-      "airtable_id": "receoSaleHGgzaphy"
     },
     {
       "title": "Deep Travel Journal",
